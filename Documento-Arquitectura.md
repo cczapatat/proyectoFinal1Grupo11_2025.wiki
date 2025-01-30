@@ -1,4 +1,4 @@
-# Objetivos de Negocio, Restricciones de Negocio y Restricciones Tecnológicas
+# Documento de arquitectura 
 
 ## **Objetivos de Negocio**
 
