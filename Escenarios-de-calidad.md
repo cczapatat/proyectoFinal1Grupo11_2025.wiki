@@ -1,4 +1,7 @@
-# Atributos de Calidad
+
+# Especificación de Escenarios de Calidad
+
+## Atributos de Calidad
 
 | **Atributo de Calidad** | **En qué situación es importante este atributo de calidad** |
 |-------------------------|--------------------------------------------------------------|
@@ -9,9 +12,8 @@
 | **Escalabilidad** | La infraestructura debe soportar el crecimiento del negocio, permitiendo la expansión de 30 a más de 100 bodegas sin afectar el rendimiento del sistema. |
 | **Latencia** | Las consultas a inventarios y registros de pedidos deben realizarse en tiempo real, con tiempos de respuesta inferiores a 2 segundos para mejorar la experiencia del usuario. |
 
-# Especificación de Escenarios de Calidad
 
-## **Escenarios para el atributo: Seguridad**
+## **Escenarios para el atributo: 🔐 Seguridad**
 ### **Escenario 1 (ID: SEC-SCN1)**
 | **ID:** SEC-SCN1 | **Atributo:** Seguridad | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
@@ -30,7 +32,7 @@
 
 ---
 
-## **Escenarios para el atributo: Integración**
+## **Escenarios para el atributo: 🔁 Integración**
 ### **Escenario 1 (ID: INT-SCN1)**
 | **ID:** INT-SCN1 | **Atributo:** Integración | **Versión:** 001 |
 |------------------|-------------------------|-----------------|
@@ -50,7 +52,8 @@
 
 ---
 
-## **Escenarios para el atributo: Confidencialidad**
+## **Escenarios para el atributo: ⛔️ Confidencialidad**
+
 ### **Escenario 1 (ID: CONF-SCN1)**
 | **ID:** CONF-SCN1 | **Atributo:** Confidencialidad | **Versión:** 001 |
 |------------------|----------------------------|-----------------|
@@ -70,7 +73,7 @@
 
 # Especificación de Escenarios de Calidad
 
-## **Escenarios para el atributo: Disponibilidad**
+## **Escenarios para el atributo: ✅ Disponibilidad**
 ### **Escenario 1 (ID: DISP-SCN1)**
 | **ID:** DISP-SCN1 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
@@ -90,7 +93,8 @@
 
 ---
 
-## **Escenarios para el atributo: Escalabilidad**
+## **Escenarios para el atributo: ↗️ Escalabilidad**
+
 ### **Escenario 1 (ID: ESC-SCN1)**
 | **ID:** ESC-SCN1 | **Atributo:** Escalabilidad | **Versión:** 001 |
 |------------------|---------------------------|-----------------|
@@ -110,7 +114,7 @@
 
 ---
 
-## **Escenarios para el atributo: Latencia**
+## **Escenarios para el atributo: 🔜 Latencia**
 ### **Escenario 1 (ID: LAT-SCN1)**
 | **ID:** LAT-SCN1 | **Atributo:** Latencia | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
