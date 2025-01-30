@@ -15,5 +15,5 @@
 # Entrega 1
 
 ## Documento de arquitectura 
-[Objetivos y restricciones]()
+[Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
