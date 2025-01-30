@@ -11,3 +11,18 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
+
+# Entrega 1
+
+## Objetivos
+[Link]()
+
+## Restricciones
+[Link]()
+
+## Requisitos de calidad
+[Link]()
+
+## Backlog de Arquitectura
+[Link]()
+
