@@ -71,7 +71,6 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se bloquea la solicitud y se genera un registro de auditoría. | El bloqueo ocurre en menos de 1 segundo y la auditoría se registra en tiempo real. |
 
-# Especificación de Escenarios de Calidad
 
 ## **Escenarios para el atributo: ✅ Disponibilidad**
 ### **Escenario 1 (ID: DISP-SCN1)**
