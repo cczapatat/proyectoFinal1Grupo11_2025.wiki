@@ -1,5 +1,3 @@
-# Documento de arquitectura 
-
 ## **Objetivos de Negocio**
 
 | **ID** | **Objetivo de Negocio** | **Descripción** | **Tiempo de Cumplimiento** | **Mejora Esperada al Negocio** | **Impacto en la Arquitectura** |
