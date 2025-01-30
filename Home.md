@@ -15,5 +15,5 @@
 # Entrega 1
 
 ## Documento de arquitectura 
-[Objetivos y restricciones]()
+[Objetivos y restricciones](Objetivos y restricciones)
 
