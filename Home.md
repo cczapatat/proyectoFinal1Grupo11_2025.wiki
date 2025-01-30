@@ -14,15 +14,6 @@
 
 # Entrega 1
 
-## Objetivos
-[Link]()
-
-## Restricciones
-[Link]()
-
-## Requisitos de calidad
-[Link]()
-
-## Backlog de Arquitectura
+## Documento de arquitectura 
 [Link]()
 
