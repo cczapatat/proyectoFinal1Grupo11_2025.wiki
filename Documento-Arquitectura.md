@@ -28,12 +28,13 @@
 | RES-TEC-001 | Stack de tecnología | El sistema debe desarrollarse en el stack de Flask/Python | Gerente de TI | Se presenta un mayor dominio de esta tecnología en todos los integrantes del equipo | Implementación debe hacerse bajo los lineamientos de diseño de la tecnología seleccionada |
 | RES-TEG-002 | Presupuesto y Recursos Humanos | El equipo se limita a 4 arquitectos por 8 semanas y 4 desarrolladores por 8 semanas. | Gerente General | Control de costos y optimización de recursos. | Priorización de funcionalidades críticas, optimización de recursos en el diseño del sistema. |
 
-# Atributos de Calidad Identificados
+# Atributos de Calidad
 
 | **Atributo de Calidad** | **En qué situación es importante este atributo de calidad** |
 |-------------------------|--------------------------------------------------------------|
-| **Disponibilidad** | La plataforma debe estar operativa 24/7 para permitir la gestión continua de ventas, inventarios y logística en los 5 países donde opera CCP. |
-| **Escalabilidad** | El sistema debe manejar el crecimiento de 30 a más de 100 bodegas en los próximos 5 años, garantizando eficiencia en el procesamiento de órdenes y logística. |
-| **Seguridad** | El sistema debe garantizar la protección de transacciones y datos de clientes, previniendo fraudes y accesos no autorizados a información confidencial. |
-| **Baja Latencia** | Los vendedores necesitan acceso inmediato a información de inventario en tiempo real para realizar pedidos sin errores y mejorar la experiencia del cliente. |
-| **Integrabilidad** | La solución debe poder integrarse con sistemas de inventario y ventas ya existentes, asegurando una sincronización en menos de 2 segundos para evitar inconsistencias en los datos. |
+| **Seguridad** | La plataforma debe proteger transacciones y datos de clientes, previniendo fraudes y accesos no autorizados en las operaciones de venta y distribución. |
+| **Integración** | El sistema debe comunicarse con plataformas de ventas, inventario y logística en tiempo real para evitar discrepancias en los datos. |
+| **Confidencialidad** | Se debe garantizar que solo personal autorizado pueda acceder a la información financiera y de clientes, asegurando cumplimiento de normativas de privacidad. |
+| **Disponibilidad** | La solución debe estar operativa 24/7 para permitir la gestión continua de inventarios, ventas y logística sin interrupciones en todos los países donde opera CCP. |
+| **Escalabilidad** | La infraestructura debe soportar el crecimiento del negocio, permitiendo la expansión de 30 a más de 100 bodegas sin afectar el rendimiento del sistema. |
+| **Latencia** | Las consultas a inventarios y registros de pedidos deben realizarse en tiempo real, con tiempos de respuesta inferiores a 2 segundos para mejorar la experiencia del usuario. |
