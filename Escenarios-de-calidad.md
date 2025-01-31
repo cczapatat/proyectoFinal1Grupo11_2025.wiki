@@ -18,7 +18,6 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | El sistema permite el registro continuo de fabricantes. | Debe garantizar operación 7x24x365 sin interrupciones. |
 
-## **Escenarios para el atributo: Disponibilidad**
 ### **Escenario 1 (ID: DISP-SCN5)**
 | **ID:** DISP-SCN5 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
