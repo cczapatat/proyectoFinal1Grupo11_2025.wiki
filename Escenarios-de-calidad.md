@@ -18,6 +18,14 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | El sistema permite el registro continuo de fabricantes. | Debe garantizar operación 7x24x365 sin interrupciones. |
 
+## **Escenarios para el atributo: Disponibilidad**
+### **Escenario 1 (ID: DISP-SCN5)**
+| **ID:** DISP-SCN5 | **Atributo:** Disponibilidad | **Versión:** 001 |
+|------------------|-----------------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario Final | Intento de acceder a la aplicación en cualquier momento | Aplicación Móvil | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se garantiza el acceso sin interrupciones. | La aplicación debe estar operativa 7x24x365 sin fallos. |
 ---
 
 ## **Escenarios para el atributo: Integración**
@@ -28,8 +36,17 @@
 | Módulo de Compras | Solicitud de integración con módulo de ventas e inventarios | Plataforma de Gestión | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se obtiene la información y se sincronizan los datos. | La integración debe completarse en menos de 2 segundos. |
-
 ---
+
+## **Escenarios para el atributo: Integración**
+### **Escenario 1 (ID: INT-SCN4)**
+| **ID:** INT-SCN4 | **Atributo:** Integración | **Versión:** 001 |
+|------------------|-------------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Aplicación Móvil | Consulta de disponibilidad de productos en tiempo real | Módulo de Inventarios | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se actualiza la disponibilidad de productos. | La información debe reflejarse en menos de 1 segundo. |
+
 
 ## **Escenarios para el atributo: Latencia**
 ### **Escenario 1 (ID: LAT-SCN3)**
@@ -58,6 +75,35 @@
 | Equipo de Cumplimiento | Modificación de reglas tributarias y legales de productos en distintos países | Módulo de Cumplimiento | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se actualizan las reglas de cumplimiento sin afectar la operación. | Los cambios deben realizarse en menos de 10 horas/hombre. |
+---
+
+## **Escenarios para el atributo: Latencia**
+### **Escenario 1 (ID: LAT-SCN4)**
+| **ID:** LAT-SCN4 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario Final | Cálculo del tiempo de entrega de productos | Aplicación Móvil | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el tiempo estimado de entrega y se notifica al usuario. | La notificación debe enviarse en menos de 2 segundos. |
+
+### **Escenario 2 (ID: LAT-SCN5)**
+| **ID:** LAT-SCN5 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario Final | Registro de tenderos en la aplicación móvil | Módulo de Autenticación | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se completa el registro exitosamente. | El proceso debe completarse en menos de 1 segundo. |
+
+---
+
+## **Escenarios para el atributo: Escalabilidad**
+### **Escenario 1 (ID: ESC-SCN3)**
+| **ID:** ESC-SCN3 | **Atributo:** Escalabilidad | **Versión:** 001 |
+|------------------|---------------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Plataforma de Ventas | Procesamiento de pedidos | Módulo de Ventas | Operativo - Alta Carga |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se procesan pedidos sin afectar el rendimiento del sistema. | Capacidad de procesar hasta 400 pedidos por minuto durante una hora. |
 
 ---
 
@@ -67,6 +113,11 @@
 | DISP-SCN3 | Registro de fabricantes y productos en menos de 3 segundos |
 | DISP-SCN4 | Registro continuo de fabricantes 7x24x365 |
 | INT-SCN3 | Integración con módulo de ventas e inventarios en menos de 2 segundos |
-| LAT-SCN3 | Optimización de compras en menos de 4 segundos |
+| INT-SCN4 | Integración en tiempo real con el módulo de inventarios |
 | MANT-SCN1 | Modificación de algoritmos en menos de 30 horas/hombre |
 | MANT-SCN2 | Cambio en reglas tributarias en menos de 10 horas/hombre |
+| DISP-SCN5 | Disponibilidad continua de la aplicación móvil |
+| LAT-SCN4 | Cálculo de entrega y notificación en menos de 2 segundos |
+| LAT-SCN5 | Registro de tenderos en menos de 1 segundo |
+| LAT-SCN3 | Optimización de compras en menos de 4 segundos |
+| ESC-SCN3 | Procesamiento de hasta 400 pedidos por minuto |
