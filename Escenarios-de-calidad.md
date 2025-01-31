@@ -1,5 +1,5 @@
 
-# Especificación de Escenarios de Calidad - Módulo de Proveedores Web
+# Especificación de Escenarios de Calidad 
 
 ## **Escenarios para el atributo: Disponibilidad**
 ### **Escenario 1 (ID: DISP-SCN3)**
