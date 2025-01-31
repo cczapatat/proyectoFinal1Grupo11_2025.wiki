@@ -17,3 +17,7 @@
 ## Documento de arquitectura 
 [Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
+[Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
+
+
+
