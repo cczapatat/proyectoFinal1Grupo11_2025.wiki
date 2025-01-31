@@ -2,24 +2,24 @@
 # Especificación de Escenarios de Calidad 
 
 ## **Escenarios para el atributo: Disponibilidad**
-### **Escenario 1 (ID: DISP-SCN3)**
-| **ID:** DISP-SCN3 | **Atributo:** Disponibilidad | **Versión:** 001 |
+### **Escenario 1 (ID: DISP-SCN1)**
+| **ID:** DISP-SCN1 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Intento de registrar un fabricante y sus productos | Módulo de Proveedores | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se almacena correctamente la información de un fabricante y sus productos. | El proceso debe completarse en menos de 3 segundos. |
 
-### **Escenario 2 (ID: DISP-SCN4)**
-| **ID:** DISP-SCN4 | **Atributo:** Disponibilidad | **Versión:** 001 |
+### **Escenario 2 (ID: DISP-SCN2)**
+| **ID:** DISP-SCN2 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Intento de registrar fabricantes | Módulo de Proveedores | Operativo - Alta Carga |
 | **Respuesta** | **Medida de la Respuesta** |
 | El sistema permite el registro continuo de fabricantes. | Debe garantizar operación 7x24x365 sin interrupciones. |
 
-### **Escenario 3 (ID: DISP-SCN5)**
-| **ID:** DISP-SCN5 | **Atributo:** Disponibilidad | **Versión:** 001 |
+### **Escenario 3 (ID: DISP-SCN3)**
+| **ID:** DISP-SCN3 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Intento de acceder a la aplicación en cualquier momento | Aplicación Móvil | Operativo - Normal |
@@ -28,7 +28,7 @@
 ---
 
 ## **Escenarios para el atributo: Integración**
-### **Escenario 1 (ID: INT-SCN3)**
+### **Escenario 1 (ID: INT-SCN1)**
 | **ID:** INT-SCN3 | **Atributo:** Integración | **Versión:** 001 |
 |------------------|-------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
@@ -38,8 +38,8 @@
 ---
 
 ## **Escenarios para el atributo: Integración**
-### **Escenario 1 (ID: INT-SCN4)**
-| **ID:** INT-SCN4 | **Atributo:** Integración | **Versión:** 001 |
+### **Escenario 2 (ID: INT-SCN2)**
+| **ID:** INT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
 |------------------|-------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Aplicación Móvil | Consulta de disponibilidad de productos en tiempo real | Módulo de Inventarios | Operativo - Normal |
@@ -48,8 +48,8 @@
 
 
 ## **Escenarios para el atributo: Latencia**
-### **Escenario 1 (ID: LAT-SCN3)**
-| **ID:** LAT-SCN3 | **Atributo:** Latencia | **Versión:** 001 |
+### **Escenario 1 (ID: LAT-SCN1)**
+| **ID:** LAT-SCN1 | **Atributo:** Latencia | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Solicitud de cálculo de optimización de compras | Módulo de Cálculo de Compras | Operativo - Normal |
@@ -77,16 +77,16 @@
 ---
 
 ## **Escenarios para el atributo: Latencia**
-### **Escenario 1 (ID: LAT-SCN4)**
-| **ID:** LAT-SCN4 | **Atributo:** Latencia | **Versión:** 001 |
+### **Escenario 1 (ID: LAT-SCN1)**
+| **ID:** LAT-SCN1 | **Atributo:** Latencia | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Cálculo del tiempo de entrega de productos | Aplicación Móvil | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se genera el tiempo estimado de entrega y se notifica al usuario. | La notificación debe enviarse en menos de 2 segundos. |
 
-### **Escenario 2 (ID: LAT-SCN5)**
-| **ID:** LAT-SCN5 | **Atributo:** Latencia | **Versión:** 001 |
+### **Escenario 2 (ID: LAT-SCN2)**
+| **ID:** LAT-SCN2 | **Atributo:** Latencia | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Registro de tenderos en la aplicación móvil | Módulo de Autenticación | Operativo - Normal |
@@ -96,7 +96,7 @@
 ---
 
 ## **Escenarios para el atributo: Escalabilidad**
-### **Escenario 1 (ID: ESC-SCN3)**
+### **Escenario 1 (ID: ESC-SCN1)**
 | **ID:** ESC-SCN3 | **Atributo:** Escalabilidad | **Versión:** 001 |
 |------------------|---------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
@@ -109,14 +109,14 @@
 ## **Tabla de Referencias**
 | **ID del Escenario** | **Descripción** |
 |---------------------|-------------------|
-| DISP-SCN3 | Registro de fabricantes y productos en menos de 3 segundos |
-| DISP-SCN4 | Registro continuo de fabricantes 7x24x365 |
-| INT-SCN3 | Integración con módulo de ventas e inventarios en menos de 2 segundos |
-| INT-SCN4 | Integración en tiempo real con el módulo de inventarios |
+| DISP-SCN1 | Registro de fabricantes y productos en menos de 3 segundos |
+| DISP-SCN2 | Registro continuo de fabricantes 7x24x365 |
+| INT-SCN1| Integración con módulo de ventas e inventarios en menos de 2 segundos |
+| INT-SCN2 | Integración en tiempo real con el módulo de inventarios |
 | MANT-SCN1 | Modificación de algoritmos en menos de 30 horas/hombre |
 | MANT-SCN2 | Cambio en reglas tributarias en menos de 10 horas/hombre |
-| DISP-SCN5 | Disponibilidad continua de la aplicación móvil |
-| LAT-SCN4 | Cálculo de entrega y notificación en menos de 2 segundos |
-| LAT-SCN5 | Registro de tenderos en menos de 1 segundo |
+| DISP-SCN1 | Disponibilidad continua de la aplicación móvil |
+| LAT-SCN1 | Cálculo de entrega y notificación en menos de 2 segundos |
+| LAT-SCN2 | Registro de tenderos en menos de 1 segundo |
 | LAT-SCN3 | Optimización de compras en menos de 4 segundos |
-| ESC-SCN3 | Procesamiento de hasta 400 pedidos por minuto |
+| ESC-SCN1 | Procesamiento de hasta 400 pedidos por minuto |
