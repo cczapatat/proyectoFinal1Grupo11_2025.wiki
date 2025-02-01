@@ -37,15 +37,6 @@
 | Se obtiene la información y se sincronizan los datos. | La integración debe completarse en menos de 2 segundos. |
 ---
 
-## **Escenarios para el atributo: Integración**
-### **Escenario 2 (ID: INT-SCN2)**
-| **ID:** INT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
-|------------------|-------------------------|-----------------|
-| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Aplicación Móvil | Consulta de disponibilidad de productos en tiempo real | Módulo de Inventarios | Operativo - Normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se actualiza la disponibilidad de productos. | La información debe reflejarse en menos de 1 segundo. |
-
 
 ## **Escenarios para el atributo: Latencia**
 ### **Escenario 1 (ID: LAT-SCN1)**
@@ -55,6 +46,17 @@
 | Usuario Final | Solicitud de cálculo de optimización de compras | Módulo de Cálculo de Compras | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se genera el resultado de la optimización de compras. | El cálculo debe completarse en menos de 4 segundos. |
+
+
+
+### **Escenario 2 (ID: LAT-SCN2)**
+| **ID:** LAT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
+|------------------|-------------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Aplicación Móvil | Consulta de disponibilidad de productos en tiempo real | Módulo de Inventarios | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se actualiza la disponibilidad de productos. | La información debe reflejarse en menos de 1 segundo. |
+
 
 ---
 
