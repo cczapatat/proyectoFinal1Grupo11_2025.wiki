@@ -19,5 +19,7 @@
 
 [Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
 
+[Historias de usuario arquitectura](https://github.com/users/cczapatat/projects/3/views/4?filterQuery=label%3A%22Quality+Attribute%22)
+
 
 
