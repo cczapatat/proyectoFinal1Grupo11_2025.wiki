@@ -57,7 +57,22 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se actualiza la disponibilidad de productos. | La información debe reflejarse en menos de 1 segundo. |
 
+### **Escenario 3 (ID: LAT-SCN3)**
+| **ID:** LAT-SCN3 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario Final | Cálculo del tiempo de entrega de productos | Aplicación Móvil | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el tiempo estimado de entrega y se notifica al usuario. | La notificación debe enviarse en menos de 2 segundos. |
 
+
+### **Escenario4 (ID: LAT-SCN4)**
+| **ID:** LAT-SCN4 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario Final | Registro de tenderos en la aplicación móvil | Módulo de Autenticación | Operativo - Normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se completa el registro exitosamente. | El proceso debe completarse en menos de 1 segundo. |
 ---
 
 ## **Escenarios para el atributo: Mantenibilidad**
@@ -76,25 +91,6 @@
 | Equipo de Cumplimiento | Modificación de reglas tributarias y legales de productos en distintos países | Módulo de Cumplimiento | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se actualizan las reglas de cumplimiento sin afectar la operación. | Los cambios deben realizarse en menos de 10 horas/hombre. |
----
-
-## **Escenarios para el atributo: Latencia**
-### **Escenario 1 (ID: LAT-SCN1)**
-| **ID:** LAT-SCN1 | **Atributo:** Latencia | **Versión:** 001 |
-|------------------|-----------------------|-----------------|
-| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Usuario Final | Cálculo del tiempo de entrega de productos | Aplicación Móvil | Operativo - Normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se genera el tiempo estimado de entrega y se notifica al usuario. | La notificación debe enviarse en menos de 2 segundos. |
-
-### **Escenario 2 (ID: LAT-SCN2)**
-| **ID:** LAT-SCN2 | **Atributo:** Latencia | **Versión:** 001 |
-|------------------|-----------------------|-----------------|
-| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Usuario Final | Registro de tenderos en la aplicación móvil | Módulo de Autenticación | Operativo - Normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se completa el registro exitosamente. | El proceso debe completarse en menos de 1 segundo. |
-
 ---
 
 ## **Escenarios para el atributo: Escalabilidad**
