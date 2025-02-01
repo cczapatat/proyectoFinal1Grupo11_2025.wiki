@@ -113,7 +113,7 @@
 | INT-SCN2 | Integración en tiempo real con el módulo de inventarios |
 | MANT-SCN1 | Modificación de algoritmos en menos de 30 horas/hombre |
 | MANT-SCN2 | Cambio en reglas tributarias en menos de 10 horas/hombre |
-| DISP-SCN1 | Disponibilidad continua de la aplicación móvil |
+| DISP-SCN3 | Disponibilidad continua de la aplicación móvil |
 | LAT-SCN1 | Cálculo de entrega y notificación en menos de 2 segundos |
 | LAT-SCN2 | Registro de tenderos en menos de 1 segundo |
 | LAT-SCN3 | Optimización de compras en menos de 4 segundos |
