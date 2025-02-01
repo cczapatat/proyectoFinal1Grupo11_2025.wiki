@@ -151,13 +151,13 @@
 | DISP-SCN3            | Disponibilidad continua de la aplicación móvil                       | 📱 Aplicación Móvil            |
 | INT-SCN1             | Integración con módulo de ventas e inventarios en menos de 2 segundos| 🔗 Plataforma de Gestión       |
 | INT-SCN2             | Consulta de disponibilidad de productos en tiempo real               | 📱 Módulo de Inventarios       |
-| LAT-SCN1             | Cálculo de optimización de compras en menos de 4 segundos            | 🧮 Módulo de Cálculo de Compras|
+| LAT-SCN1             | Cálculo de optimización de compras en menos de 4 segundos            | 🧮 Lambda de Cálculo de Compras|
 | LAT-SCN2             | Actualización de disponibilidad de productos en menos de 1 segundo   | 📱 Módulo de Inventarios       |
 | LAT-SCN3             | Cálculo del tiempo de entrega de productos en menos de 2 segundos    | 📱 Aplicación Móvil            |
 | LAT-SCN4             | Registro de tenderos en la aplicación móvil en menos de 1 segundo    | 📱 Módulo de Autenticación     |
 | LAT-SCN5             | Localización de un producto en la bodega en menos de 1 segundo       | 🌐 Aplicación Web Logística    |
 | LAT-SCN6             | Actualización en tiempo real de la ubicación de camiones en 500ms    | 🌐 Aplicación Web Logística    |
-| MANT-SCN1            | Modificación de algoritmos en menos de 30 horas/hombre               | 🧮 Módulo de Cálculo de Compras|
+| MANT-SCN1            | Modificación de algoritmos en menos de 30 horas/hombre               | 🧮 Lambda de Cálculo de Compras|
 | MANT-SCN2            | Cambios en reglas tributarias en menos de 10 horas/hombre            | ⚖️ Módulo de Cumplimiento      |
 | ESC-SCN1             | Procesamiento de hasta 400 pedidos por minuto durante una hora       | 🌐 Módulo de Ventas            |
 | REND-SCN1            | Generación de rutas de entrega optimizadas en menos de 5 segundos    | 🌐 Aplicación Web Logística    |
