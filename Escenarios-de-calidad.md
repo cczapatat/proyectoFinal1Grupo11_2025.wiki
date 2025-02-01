@@ -66,13 +66,31 @@
 | Se genera el tiempo estimado de entrega y se notifica al usuario. | La notificación debe enviarse en menos de 2 segundos. |
 
 
-### **Escenario4 (ID: LAT-SCN4)**
+### **Escenario 4 (ID: LAT-SCN4)**
 | **ID:** LAT-SCN4 | **Atributo:** Latencia | **Versión:** 001 |
 |------------------|-----------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Registro de tenderos en la aplicación móvil | Módulo de Autenticación | Operativo - Normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se completa el registro exitosamente. | El proceso debe completarse en menos de 1 segundo. |
+
+
+### **Escenario 5 (ID: LAT-SCN5)**
+| **ID:** LAT-SCN5 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente**        | **Estímulo**                                        | **Artefacto**                 | **Ambiente**        |
+| Usuario Final     | Solicitud para localizar un producto en la bodega   | Aplicación Web Logística      | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                          |
+| El sistema localiza y muestra la ubicación del producto. | La localización debe completarse en menos de 1 segundo. |
+
+### **Escenario 6 (ID: LAT-SCN6)**
+| **ID:** LAT-SCN6 | **Atributo:** Latencia | **Versión:** 001 |
+|------------------|-----------------------|-----------------|
+| **Fuente**        | **Estímulo**                                       | **Artefacto**                 | **Ambiente**        |
+| Encargado de Logística | Consulta de la ubicación de camiones en tiempo real | Aplicación Web Logística      | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                          |
+| El sistema actualiza el mapa y la posición de los camiones. | La actualización debe realizarse en menos de 500 milisegundos. |
+
 ---
 
 ## **Escenarios para el atributo: Mantenibilidad**
@@ -101,6 +119,26 @@
 | Plataforma de Ventas | Procesamiento de pedidos | Módulo de Ventas | Operativo - Alta Carga |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se procesan pedidos sin afectar el rendimiento del sistema. | Capacidad de procesar hasta 400 pedidos por minuto durante una hora. |
+
+---
+
+## **Escenarios para el atributo: Rendimiento**
+
+### **Escenario 1 (ID: REND-SCN1)**
+| **ID:** REND-SCN1 | **Atributo:** Rendimiento | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                    | **Artefacto**                 | **Ambiente**        |
+| Usuario Final     | Generación de rutas de entrega de camiones      | Aplicación Web Logística      | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                      |
+| El sistema genera rutas de entrega optimizadas. | El cálculo debe completarse en menos de 5 segundos. |
+
+### **Escenario 2 (ID: REND-SCN2)**
+| **ID:** REND-SCN2 | **Atributo:** Rendimiento | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
+| Usuario Final     | Solicitud de recomendación para orden de compra   | Aplicación Web Logística      | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                        |
+| El sistema entrega la solución óptima para la orden. | La recomendación debe completarse en menos de 2 segundos. |
 
 ---
 
