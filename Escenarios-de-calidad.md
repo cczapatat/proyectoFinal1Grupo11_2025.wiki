@@ -142,6 +142,46 @@
 
 ---
 
+## **Escenarios para el atributo: Seguridad**
+
+### **Escenario 1 (ID: SEG-SCN1)**
+| **ID:** SEG-SCN1 | **Atributo:** Seguridad | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
+|  Usuario no autorizado     | Intento de acceso a datos sensibles   | Sistema de autenticación y autorización     | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                        |
+| Bloqueo del acceso no autorizado. | El bloqueo debe ocurrir en menos de 1 segundo. |
+
+### **Escenario 2 (ID: SEG-SCN2)**
+| **ID:** SEG-SCN2 | **Atributo:** Seguridad | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
+|  Usuario    | Inicio de sesión en un dispositivo no reconocido.   | Sistema de autenticación.    | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                        |
+| Notificación al correo electrónico del usuario. | La notificación debe enviarse el 100% de las veces. |
+
+---
+
+## **Escenarios para el atributo: Integración**
+
+### **Escenario 1 (ID: INT-SCN1)**
+| **ID:** INT-SCN1 | **Atributo:** Integración | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
+|  Usuario     |  Realización de un pedido de orden de compra   | Sistema de inventarios     | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                        |
+| Actualización del inventario en tiempo real. | La actualización debe completarse en menos de 2 segundos. |
+
+### **Escenario 2 (ID: INT-SCN2)**
+| **ID:** INT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
+|------------------|--------------------------|-----------------|
+| **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
+|  Administrador    | Actualización del catálogo de productos.   | Sistema de Stock.    | Operativo - Normal  |
+| **Respuesta**     | **Medida de la Respuesta**                        |
+| Sincronización automática con todas las bodegas. | La sincronización debe ocurrir el 100% de las veces. |
+
+---
+
 ## **Tabla de Referencias**
 
 | **ID del Escenario** | **Descripción**                                                      | **Artefacto**                  |
