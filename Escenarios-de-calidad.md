@@ -202,3 +202,7 @@
 | ESC-SCN1             | Procesamiento de hasta 400 pedidos por minuto durante una hora       | 🌐 Módulo de Ventas            |
 | REND-SCN1            | Generación de rutas de entrega optimizadas en menos de 5 segundos    | 🌐 Aplicación Web Logística    |
 | REND-SCN2            | Recomendación para orden de compra en menos de 2 segundos            | 🌐 Aplicación Web Logística    |
+| SEG-SCN1             | Cualquier operación sospechosa deberá ser detectada en menos de 2 segundos           | 🌐 Aplicación Web Logística    |
+| SEG-SCN2             | Solo las personas encargadas para poder realizar las compras y autorizar las ventas deben poder realizar estas operaciones            | 🌐 Aplicación Web Logística    |
+| INT-SCN1             | La información de esos sistemas debe poderse importar en menos de 2 segundos           | 📱 Aplicación Móvil            |
+| INT-SCN2             | El módulo de compras debe poderse integrar con el módulo de ventas e inventarios            | 🌐 Aplicación Web Logística    |
