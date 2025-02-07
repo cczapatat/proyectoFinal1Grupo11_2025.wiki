@@ -8,8 +8,6 @@
 [Historias de usuario arquitectura](https://github.com/users/cczapatat/projects/3/views/4?filterQuery=label%3A%22Quality+Attribute%22)
 
 ## Vision de arquitectura
-### Diagrama de contexto
-
 ### Modelo de contexto
 ![DiagramaContextoEntrega2](https://github.com/user-attachments/assets/7b5fd147-6f25-4e7a-9678-a105a6fa9689)
 ### Modelo de dominio
