@@ -16,7 +16,7 @@
 ---
 ## Documento Estrategias de pruebas Refinado
 
-[Documento]()
+[Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/ERCPzi3h-MRFhAw2AhcSqEkBRIafa5XWVG9Ona_m1jzDqw?e=M0xgST)
 
 ---
 ## Frameworks y Ambientes
