@@ -13,7 +13,9 @@
 ---
 
 # [Semana 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3)
+* 
 * [Capacidad del Equipo / Velocidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#capacidad-del-equipo--velocidad)
+* [Documento Estrategias de pruebas Refinado](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#documento-estrategias-de-pruebas-refinado)
 * [Frameworks y Ambientes](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#frameworks-y-ambientes)
 
 # [Semana 2](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-2)
