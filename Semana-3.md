@@ -1,5 +1,9 @@
 # Semana 3
 
+## Escenarios de Calidad
+[Hoja de trabajo escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Hoja-de-trabajo-escenarios-de-calidad)
+
+---
 ## Capacidad del Equipo / Velocidad
 
 - **La capacidad del equipo por Sprint es de 31 puntos de Historia** - Documento soporte calculo: [Enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/c_zapatat_uniandes_edu_co/ESAeDlxlecVNkXKTtqoZ8SMBHsnfw8LpVlTDuh6ZjJUWmQ?e=q265ry)
