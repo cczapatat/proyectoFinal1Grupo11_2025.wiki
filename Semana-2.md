@@ -3,9 +3,9 @@
 ## Documento de arquitectura 
 [Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
-[Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
+[Hoja de trabajo escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 
-[Historias de usuario arquitectura](https://github.com/users/cczapatat/projects/3/views/4?filterQuery=label%3A%22Quality+Attribute%22)
+[Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ## Vision de arquitectura
 ### Modelo de contexto
