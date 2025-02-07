@@ -13,7 +13,7 @@
 ---
 
 # [Semana 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3)
-* [Escenarios de Calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#escenarios-de-calidad)
+* [Escenarios de Calidad Refinados](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#escenarios-de-calidad)
 * [Capacidad del Equipo / Velocidad / HU Priorizadas](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#capacidad-del-equipo--velocidad--hu-priorizadas)
 * [Documento Estrategias de pruebas Refinado](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#documento-estrategias-de-pruebas-refinado)
 * [Frameworks y Ambientes](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#frameworks-y-ambientes)
