@@ -11,6 +11,11 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
+## Tablero de Tareas Semanales
+
+**[Tablero](https://github.com/users/cczapatat/projects/3/views/7)**
+
+---
 
 # [Semana 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3)
 * [Escenarios de Calidad Refinados](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#escenarios-de-calidad-refinados)
