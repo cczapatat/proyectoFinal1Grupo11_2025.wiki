@@ -9,7 +9,9 @@
 
 ## Vision de arquitectura
 ### Diagrama de contexto
-![DiagramaContexto](https://github.com/user-attachments/assets/64d530cb-7290-46bb-a1c1-51ba2139eca9)
+
+### Modelo de contexto
+![DiagramaContextoEntrega2](https://github.com/user-attachments/assets/7b5fd147-6f25-4e7a-9678-a105a6fa9689)
 ### Modelo de dominio
 ![Modelo de Dominio](https://github.com/user-attachments/assets/44936b62-6c36-46b0-86de-a37d8875f10b)
 ### Diagrama de componentes
