@@ -25,16 +25,6 @@
 | Se garantiza el acceso sin interrupciones. | La aplicación debe estar operativa 7x24x365 sin fallos. |
 ---
 
-## **Escenarios para el atributo: Integración**
-### **Escenario 1 (ID: INT-SCN1)**
-| **ID:** INT-SCN3 | **Atributo:** Integración | **Versión:** 001 |
-|------------------|-------------------------|-----------------|
-| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Módulo de Compras | Solicitud de integración con módulo de ventas e inventarios | Plataforma de Gestión | Operativo - Normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se obtiene la información y se sincronizan los datos. | La integración debe completarse en menos de 2 segundos. |
----
-
 
 ## **Escenarios para el atributo: Latencia**
 ### **Escenario 1 (ID: LAT-SCN1)**
