@@ -9,7 +9,11 @@
 - **Tablero con HU priorizadas**: [Enlace](https://github.com/users/cczapatat/projects/3/views/5)
 
 ---
+## Documento Estrategias de pruebas Refinado
 
+[Documento]()
+
+---
 ## Frameworks y Ambientes
 
 ### Framework para pruebas
