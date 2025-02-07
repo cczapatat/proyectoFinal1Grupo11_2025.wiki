@@ -168,9 +168,9 @@
 | **ID:** INT-SCN1 | **Atributo:** Integración | **Versión:** 001 |
 |------------------|--------------------------|-----------------|
 | **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
-|  Usuario     |  Realización de un pedido de orden de compra   | Sistema de inventarios     | Operativo - Normal  |
+|  Usuario     |  Realización de un pedido de orden de compra   | Sistema de ventas     | Operativo - Normal  |
 | **Respuesta**     | **Medida de la Respuesta**                        |
-| Actualización del inventario en tiempo real. | La actualización debe completarse en menos de 2 segundos. |
+| Actualización del modulo de ventas. | La actualización en el modulo de ventas debe completarse el 100% de las veces. |
 
 ### **Escenario 2 (ID: INT-SCN2)**
 | **ID:** INT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
