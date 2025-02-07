@@ -5,7 +5,7 @@
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ---
-## Capacidad del Equipo / Velocidad
+## Capacidad del Equipo / Velocidad / HU Priorizadas
 
 - **La capacidad del equipo por Sprint es de 31 puntos de Historia** - Documento soporte calculo: [Enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/c_zapatat_uniandes_edu_co/ESAeDlxlecVNkXKTtqoZ8SMBHsnfw8LpVlTDuh6ZjJUWmQ?e=q265ry)
 
