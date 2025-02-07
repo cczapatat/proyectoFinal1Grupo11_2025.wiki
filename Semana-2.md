@@ -3,7 +3,7 @@
 ## Documento de arquitectura 
 [Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
-[Hoja de trabajo escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Hoja-de-trabajo-escenarios-de-calidad)
+[Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
 
 [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
