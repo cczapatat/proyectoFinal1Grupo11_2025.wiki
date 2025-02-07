@@ -110,13 +110,20 @@
 
 ## **Escenarios para el atributo: Escalabilidad**
 ### **Escenario 1 (ID: ESC-SCN1)**
-| **ID:** ESC-SCN3 | **Atributo:** Escalabilidad | **Versión:** 001 |
+| **ID:** ESC-SCN1 | **Atributo:** Escalabilidad | **Versión:** 001 |
 |------------------|---------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Plataforma de Ventas | Procesamiento de pedidos | Módulo de Ventas | Operativo - Alta Carga |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se procesan pedidos sin afectar el rendimiento del sistema. | Capacidad del sistema para gestionar el incremento de pedidos de 100 a 400 por minuto durante una hora |
 
+### **Escenario 2 (ID: ESC-SCN2)**
+| **ID:** ESC-SCN2 | **Atributo:** Escalabilidad | **Versión:** 001 |
+|------------------|---------------------------|-----------------|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Algoritmo calculo de rutas | Inicio de calculo | Módulo de rutas | Operativo - Alta Carga |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se generan el calculo de las rutas de los camiones | Capacidad del sistema para generar las rutas de camiones de 20 camiones en menos de 5segundos a 100 camiones en periodos de 10segundos durante una hora. |
 ---
 
 ## **Escenarios para el atributo: Seguridad**
