@@ -16,7 +16,6 @@
 |--------|----------------------------|-----------------|----------------------------------|------------------------------|--------------------------------|
 | RES-NEG-002 | Plazo Estricto | El prototipo debe estar listo en 16 semanas sin posibilidad de extensión. | Gerente de Proyecto | Garantizar acceso a inversión y continuidad del proyecto. | Diseño modular con entregas incrementales, MVP funcional dentro del plazo. |
 | RES-NEG-003 | Cumplimiento Normativo | El sistema debe cumplir con normativas comerciales y tributarias de cada país. | Gerente de Cumplimiento Normativo | Evitar sanciones y garantizar operaciones legales. | Implementación de un módulo adaptable para normativas, cambios en menos de 10 horas/hombre. |
-| RES-NEG-004 | Integración con Módulos de Ventas y Compras | La sincronización entre compras, ventas e inventarios debe ser inmediata. | Director de Compras | Evitar errores de abastecimiento y mejorar la gestión del stock. | Integración en menos de 2 segundos, optimización de cálculos de compras en menos de 4 segundos. |
 | RES-NEG-005 | Seguridad en el Manejo de Datos | El sistema debe garantizar la protección de datos de clientes y transacciones. | Gerente de Seguridad de TI | Cumplir con normativas de protección de datos y evitar fraudes. | Implementación de encriptación, detección de fraudes en menos de 2 segundos. |
 
 ---
