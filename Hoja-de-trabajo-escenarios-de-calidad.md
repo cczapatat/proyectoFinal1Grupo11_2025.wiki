@@ -1,6 +1,4 @@
 
-# Especificación de Escenarios de Calidad 
-
 ## **Escenarios para el atributo: Disponibilidad**
 ### **Escenario 1 (ID: DISP-SCN1)**
 | **ID:** DISP-SCN1 | **Atributo:** Disponibilidad | **Versión:** 001 |
@@ -118,7 +116,7 @@
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Plataforma de Ventas | Procesamiento de pedidos | Módulo de Ventas | Operativo - Alta Carga |
 | **Respuesta** | **Medida de la Respuesta** |
-| Se procesan pedidos sin afectar el rendimiento del sistema. | Capacidad de procesar hasta 400 pedidos por minuto durante una hora. |
+| Se procesan pedidos sin afectar el rendimiento del sistema. | Capacidad del sistema para gestionar el incremento de pedidos de 100 a 400 por minuto durante una hora |
 
 ---
 
