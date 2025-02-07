@@ -11,7 +11,7 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
-## Tablero de Tareas Semanales
+## Tablero Plan de Trabajo
 
 **[Tablero](https://github.com/users/cczapatat/projects/3/views/7)**
 
