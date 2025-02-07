@@ -1,6 +1,6 @@
 # Semana 3
 
-## Escenarios de Calidad
+## Escenarios de Calidad Refinados
 * [Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
