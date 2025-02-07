@@ -1,23 +1,16 @@
 
 ## **Escenarios para el atributo: Disponibilidad**
+
 ### **Escenario 1 (ID: DISP-SCN1)**
 | **ID:** DISP-SCN1 | **Atributo:** Disponibilidad | **Versión:** 001 |
-|------------------|-----------------------------|-----------------|
-| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Usuario Final | Intento de registrar un fabricante y sus productos | Módulo de Proveedores | Operativo - Normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se almacena correctamente la información de un fabricante y sus productos. | El proceso debe completarse en menos de 3 segundos. |
-
-### **Escenario 2 (ID: DISP-SCN2)**
-| **ID:** DISP-SCN2 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Intento de registrar fabricantes | Módulo de Proveedores | Operativo - Alta Carga |
 | **Respuesta** | **Medida de la Respuesta** |
 | El sistema permite el registro continuo de fabricantes. | Debe garantizar operación 7x24x365 sin interrupciones. |
 
-### **Escenario 3 (ID: DISP-SCN3)**
-| **ID:** DISP-SCN3 | **Atributo:** Disponibilidad | **Versión:** 001 |
+### **Escenario 2 (ID: DISP-SCN2)**
+| **ID:** DISP-SCN2 | **Atributo:** Disponibilidad | **Versión:** 001 |
 |------------------|-----------------------------|-----------------|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario Final | Intento de acceder a la aplicación en cualquier momento | Aplicación Móvil | Operativo - Normal |
