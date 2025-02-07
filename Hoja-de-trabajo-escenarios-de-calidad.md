@@ -89,7 +89,7 @@
 | **Respuesta**     | **Medida de la Respuesta**                          |
 | El sistema actualiza el mapa y la posición de los camiones. | La actualización debe realizarse en menos de 500 milisegundos. |
 
-### **Escenario 1 (ID: LAT-SCN6)**
+### **Escenario 7 (ID: LAT-SCN7)**
 | **ID:** LAT-SCN7 | **Atributo:** Rendimiento | **Versión:** 001 |
 |------------------|--------------------------|-----------------|
 | **Fuente**        | **Estímulo**                                    | **Artefacto**                 | **Ambiente**        |
@@ -97,8 +97,8 @@
 | **Respuesta**     | **Medida de la Respuesta**                      |
 | El sistema genera rutas de entrega optimizadas. | El cálculo debe completarse en menos de 5 segundos. |
 
-### **Escenario 2 (ID: LAT-SCN7)**
-| **ID:** LAT-SCN7 | **Atributo:** Rendimiento | **Versión:** 001 |
+### **Escenario 8 (ID: LAT-SCN8)**
+| **ID:** LAT-SCN8 | **Atributo:** Rendimiento | **Versión:** 001 |
 |------------------|--------------------------|-----------------|
 | **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
 | Usuario Final     | Solicitud de recomendación para orden de compra   | Aplicación Web Logística      | Operativo - Normal  |
@@ -194,8 +194,8 @@
 | MANT-SCN1            | Modificación de algoritmos en menos de 30 horas/hombre               | 🧮 Lambda de Cálculo de Compras|
 | MANT-SCN2            | Cambios en reglas tributarias en menos de 10 horas/hombre            | ⚖️ Módulo de Cumplimiento      |
 | ESC-SCN1             | Procesamiento de hasta 400 pedidos por minuto durante una hora       | 🌐 Módulo de Ventas            |
-| LAT-SCN6            | Generación de rutas de entrega optimizadas en menos de 5 segundos    | 🌐 Aplicación Web Logística    |
-| LAT-SCN7            | Recomendación para orden de compra en menos de 2 segundos            | 🌐 Aplicación Web Logística    |
+| LAT-SCN7            | Generación de rutas de entrega optimizadas en menos de 5 segundos    | 🌐 Aplicación Web Logística    |
+| LAT-SCN8            | Recomendación para orden de compra en menos de 2 segundos            | 🌐 Aplicación Web Logística    |
 | SEG-SCN1             | Cualquier operación sospechosa deberá ser detectada en menos de 2 segundos           | 🌐 Aplicación Web Logística    |
 | SEG-SCN2             | Solo las personas encargadas para poder realizar las compras y autorizar las ventas deben poder realizar estas operaciones            | 🌐 Aplicación Web Logística    |
 | INT-SCN1             | La aplicación le recomendará a los encargados de la bodega, la forma más óptima y rápida de seleccionar todos los productos de un pedido         | 📱 Módulo de Bodega |
