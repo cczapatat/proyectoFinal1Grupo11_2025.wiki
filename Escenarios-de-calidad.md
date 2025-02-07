@@ -168,9 +168,9 @@
 | **ID:** INT-SCN1 | **Atributo:** Integración | **Versión:** 001 |
 |------------------|--------------------------|-----------------|
 | **Fuente**        | **Estímulo**                                      | **Artefacto**                 | **Ambiente**        |
-|  Usuario     |  Realización de un pedido de orden de compra   | Sistema de ventas     | Operativo - Normal  |
+|  Usuario     |  Selección de productos de un pedido   | Sistema de Bodega | Operativo - Normal  |
 | **Respuesta**     | **Medida de la Respuesta**                        |
-| Actualización del modulo de ventas. | La actualización en el modulo de ventas debe completarse el 100% de las veces. |
+| Sugerencia de selección optima de los productos | Los sistemas de productos y bodega se deberan integrar el 100% de las veces para dar la respuesta adecuada. |
 
 ### **Escenario 2 (ID: INT-SCN2)**
 | **ID:** INT-SCN2 | **Atributo:** Integración | **Versión:** 001 |
@@ -204,5 +204,5 @@
 | REND-SCN2            | Recomendación para orden de compra en menos de 2 segundos            | 🌐 Aplicación Web Logística    |
 | SEG-SCN1             | Cualquier operación sospechosa deberá ser detectada en menos de 2 segundos           | 🌐 Aplicación Web Logística    |
 | SEG-SCN2             | Solo las personas encargadas para poder realizar las compras y autorizar las ventas deben poder realizar estas operaciones            | 🌐 Aplicación Web Logística    |
-| INT-SCN1             | La información de esos sistemas debe poderse importar en menos de 2 segundos           | 📱 Aplicación Móvil            |
+| INT-SCN1             | La aplicación le recomendará a los encargados de la bodega, la forma más óptima y rápida de seleccionar todos los productos de un pedido         | 📱 Módulo de Bodega |
 | INT-SCN2             | El módulo de compras debe poderse integrar con el módulo de ventas e inventarios            | 🌐 Aplicación Web Logística    |
