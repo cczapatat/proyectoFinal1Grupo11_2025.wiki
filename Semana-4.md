@@ -1,9 +1,15 @@
 # Semana 4
 
-## Modelos de arquitectura, patrones detallados y experimento
+## Modelos de arquitectura, Patrones Detallados y Experimento
 
 * [Diseño detallado de Arquitectura]()
 * [Diseño de Experimento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EVL8URrJpn9Fmv4G7U1MSGcBQCHAYe028Ry1x4sOAsaMmg?e=VE2NeW)
+
+### Diagramas de Referencia para Experimentos:
+
+#### DISP-SCN1 - Disponibilidad - Registro de fabricantes
+
+#### LTN-SCN2 - Latencia - Consulta disponibilidad de productos
 
 ## Refinamiento estrategia de pruebas
 
