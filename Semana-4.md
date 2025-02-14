@@ -21,5 +21,5 @@
 
 ## Plan de trabajo y tablero
 
-[Enlace](https://github.com/users/cczapatat/projects/3/views/7)
+[Enlace](https://github.com/users/cczapatat/projects/3/views/7)<br>
 _Las actividades planeadas de la semana se cerraron con éxito_
