@@ -16,6 +16,11 @@
 **[Tablero](https://github.com/users/cczapatat/projects/3/views/7)**
 
 ---
+# [Semana 4](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-4)
+* [Modelos de arquitectura, patrones detallados y experimento](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-4#modelos-de-arquitectura-patrones-detallados-y-experimento)
+* [Refinamiento estrategia de pruebas](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-4#refinamiento-estrategia-de-pruebas)
+* [Plan de trabajo y tablero](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-4#plan-de-trabajo-y-tablero)
+---
 
 # [Semana 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3)
 * [Escenarios de Calidad Refinados](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-3#escenarios-de-calidad-refinados)
