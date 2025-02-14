@@ -9,7 +9,11 @@
 
 #### DISP-SCN1 - Disponibilidad - Registro de fabricantes
 
+
 #### LTN-SCN2 - Latencia - Consulta disponibilidad de productos
+![LTN-SCN2 - Latencia - Consulta disponibilidad de productos](https://github.com/user-attachments/assets/8ead2054-8e9a-445f-a61e-7962e42081dc)
+[Enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EYVBI9b6HaxNvKNqccnwVrkBaWllC4VX9idrxxrksb1u0A?e=2saO61)
+
 
 ## Refinamiento estrategia de pruebas
 
