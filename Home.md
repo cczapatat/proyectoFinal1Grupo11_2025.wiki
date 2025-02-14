@@ -11,9 +11,12 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
-## Tablero Plan de Trabajo
+## Tableros
 
-**[Tablero](https://github.com/users/cczapatat/projects/3/views/7)**
+* [Plan de Trabajo Semana a Semana](https://github.com/users/cczapatat/projects/3/views/7)
+* [Epicas a Desarrollar](https://github.com/users/cczapatat/projects/3/views/2)
+* [Historias de Usuario](https://github.com/users/cczapatat/projects/3/views/5)
+* [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ---
 # [Semana 4](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-4)
