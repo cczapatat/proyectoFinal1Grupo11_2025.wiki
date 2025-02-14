@@ -8,7 +8,8 @@
 ### Diagramas de Referencia para Experimentos:
 
 #### DISP-SCN1 - Disponibilidad - Registro de fabricantes
-
+![DISP-SCN1 - Disponibilidad - Registro de fabricantes](https://github.com/user-attachments/assets/f9c01404-8cee-42e2-a6e0-050f36fbe522)
+[Enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/Eaqb4N6LC-VGrqrQyxYCWEcBUqQmV5enoTSt_XisNFsMoQ?e=izhndg)
 
 #### LTN-SCN2 - Latencia - Consulta disponibilidad de productos
 ![LTN-SCN2 - Latencia - Consulta disponibilidad de productos](https://github.com/user-attachments/assets/8ead2054-8e9a-445f-a61e-7962e42081dc)
