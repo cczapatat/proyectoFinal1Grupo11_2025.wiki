@@ -2,9 +2,27 @@
 
 ## Modelos de arquitectura, Patrones Detallados y Experimento
 
-* [Diseño detallado de Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EeEKO3ndzuVOjT7yJAsM9wIBXkUN0B87Q1wZfQ4GpvDG3Q?e=ouR94R)
-* [Diseño de Experimento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EVL8URrJpn9Fmv4G7U1MSGcBQCHAYe028Ry1x4sOAsaMmg?e=VE2NeW)
+### [Diseño detallado de Arquitectura - PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EeEKO3ndzuVOjT7yJAsM9wIBXkUN0B87Q1wZfQ4GpvDG3Q?e=ouR94R)
 
+### Diagramas del Diseño Detallado de Arquitectura
+#### Modelo De Componentes Detallado 
+![Modelo De Componentes Detallado](https://github.com/user-attachments/assets/e2dd128d-7558-47e7-93fd-2d29c5885f31)
+<br>
+[enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EafIL0T3MbxKvAsat7SMX-cBDEFfAuN3pzeoTjvYbzKzhg?e=TyqNCc)
+
+#### Modelo De Despliegue Detallado
+![Modelo De Despliegue Detallado](https://github.com/user-attachments/assets/874e472f-e512-47f8-871b-bec9ae606f78)
+<br>
+[enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/ES6hEpRQCVVNsL3Sb6Whi08B1--xIUaXtDTi1-YNborh0Q?e=ZGjdl2)
+
+#### Modelo de Información Detallado
+![Modelo de Información Detallado](https://github.com/user-attachments/assets/d39b6bfe-60c1-4ae7-a26d-723e8ee4321f)
+<br>
+[enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EaoJ_8ifM9hHmugXKWpEOkgBecEF4kA-w_qTH7l03IhRHA?e=3kWAvE)
+
+### [Diseño de Experimento - PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EVL8URrJpn9Fmv4G7U1MSGcBQCHAYe028Ry1x4sOAsaMmg?e=VE2NeW)
+
+---
 ### Diagramas de Referencia para Experimentos:
 
 #### DISP-SCN1 - Disponibilidad - Registro de fabricantes
@@ -17,11 +35,12 @@
 <br>
 [Enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EYVBI9b6HaxNvKNqccnwVrkBaWllC4VX9idrxxrksb1u0A?e=2saO61)
 
-
+---
 ## Refinamiento estrategia de pruebas
 
 [Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/ERCPzi3h-MRFhAw2AhcSqEkBRIafa5XWVG9Ona_m1jzDqw?e=M0xgST)
 
+---
 ## Plan de trabajo y tablero
 
 [Enlace](https://github.com/users/cczapatat/projects/3/views/7)<br>
