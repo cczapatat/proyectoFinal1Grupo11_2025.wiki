@@ -36,7 +36,7 @@
 [Enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EYVBI9b6HaxNvKNqccnwVrkBaWllC4VX9idrxxrksb1u0A?e=2saO61)
 
 ---
-## Refinamiento estrategia de pruebas V3
+## Estrategia de Pruebas Refinadas V3
 
 [Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EVfmxt5MRvpChru4XCtU1TIBCGAO7fwB3A_KKf1WGz_zDA?e=qdXTuy)
 
