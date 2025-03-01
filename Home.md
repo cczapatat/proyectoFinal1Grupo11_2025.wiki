@@ -19,6 +19,13 @@
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ---
+# [Semana 6](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6)
+* [Informe de avance de la ejecución de los experimentos.](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#informe-de-avance-de-la-ejecuci%C3%B3n-de-los-experimentos)
+* [Avance del prototipo (mockup) web/móvil.](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#avance-del-prototipo--mockup-webm%C3%B3vil)
+* [Actualización del documento de arquitectura](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#actualizaci%C3%B3n-del-documento-de-arquitectura)
+* [Plan de trabajo y tablero](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#plan-de-trabajo-y-tablero)
+
+---
 # [Semana 5](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-5)
 * [Modelos de arquitectura, patrones detallados y experimento](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-5#modelos-de-arquitectura-patrones-detallados-y-experimento)
 * [Estrategia de Pruebas Refinadas V3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-5#estrategia-de-pruebas-refinadas-v3)
