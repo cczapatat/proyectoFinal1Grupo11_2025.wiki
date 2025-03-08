@@ -19,6 +19,13 @@
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ---
+# [Semana 7](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7)
+* [Versión final del prototipo](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#versi%C3%B3n-final-del-prototipo)
+* [Resultados finales de experimentación](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#resultados-finales-de-experimentaci%C3%B3n)
+* [Actualización del documento de arquitectura](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#actualizaci%C3%B3n-del-documento-de-arquitectura)
+* [Versión inicial del plan de trabajo Proyecto Final 2](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#versi%C3%B3n-inicial-del-plan-de-trabajo-proyecto-final-2)
+* [Plan de trabajo y tablero](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#plan-de-trabajo-y-tablero)
+---
 # [Semana 6](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6)
 * [Informe de avance de la ejecución de los experimentos.](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#informe-de-avance-de-la-ejecuci%C3%B3n-de-los-experimentos)
 * [Avance del prototipo (mockup) web/móvil.](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-6#avance-del-prototipo--mockup-webm%C3%B3vil)
