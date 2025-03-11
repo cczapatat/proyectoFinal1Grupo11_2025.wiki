@@ -8,6 +8,8 @@
 ---
 ## Historias de usuario detalladas del Sprint 1 del Proyecto Final II
 
+### [Tablero Sprint 1](https://github.com/users/cczapatat/projects/3/views/10)
+
 - [[HU-06] Registrar un nuevo producto individual](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/issues/6)
 - [[HU-08] Registrar un vendedor](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/issues/8)
 - [[HU-09] Registro de cliente en aplicativo movil](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/issues/9)
