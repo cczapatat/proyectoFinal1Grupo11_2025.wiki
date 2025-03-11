@@ -19,6 +19,15 @@
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 
 ---
+# [Semana 8](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8)
+- [Documento final de arquitectura Proyecto I](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#documento-final-de-arquitectura-proyecto-i)
+- [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#historias-de-usuario-detalladas-del-sprint-1-del-proyecto-final-ii)
+- [Presentación del prototipo web/móvil final](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#presentaci%C3%B3n-del-prototipo-webm%C3%B3vil-final)
+- [Documento de lecciones aprendidas Proyecto I](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#documento-de-lecciones-aprendidas-proyecto-i)
+- [Plan de trabajo y tablero cerrados](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#plan-de-trabajo-y-tablero-cerrados)
+- [Video con evidencias](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#video-con-evidencias)
+
+---
 # [Semana 7](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7)
 * [Versión final del prototipo](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#versi%C3%B3n-final-del-prototipo)
 * [Resultados finales de experimentación](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-7#resultados-finales-de-experimentaci%C3%B3n)
