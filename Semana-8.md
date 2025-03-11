@@ -26,7 +26,7 @@
 ---
 ## Documento de lecciones aprendidas Proyecto I
 
-[PDF]()
+[PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/Ea9vl_KhWmVJrigx4X6SgRMBZPhvIDw4Yw-jYI8D2OQ8bg?e=I8UqKu)
 
 ---
 ## Plan de trabajo y tablero cerrados
