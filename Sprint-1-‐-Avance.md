@@ -9,7 +9,20 @@
 Se establecen dos flujos de trabajo, el primero enfoca en la validación de pruebas unitarias y cobertura de código por cada componente; el segundo se enfoca en integrar el código de una rama _feature_ o _fix_ que cuenta con una **pull request** abierto sobre la rama principal (**main**) posterior a una revisión y aprobación de un compañero diferente a quien creo el **pull request**
 
 - - [push_feature_fix_branch](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/push_feature_fix_branch.yml)
+1. Este workflow se dispara cuando se realiza un push en las ramas cuyo nombre tienen son de la forma `feature/HU**` `o fix/HU**`. De esta forma garantizamos que el proceso ejecutado de CI relacionados a validación de testing y coverage sean ejecutados solo en ramas feature o fix. 
+
+2. Dentro de este workflow se ha establecidio condiciones para determinar si debemos proceder con la validacion segun el mensaje de confirmación o eventos especificos tales como _workflow_call_, _workflow_dispatch_ o _pull_request_review_. 
+
+3. Tambien dentro del workflow hay una parametrizacion del servicio PostgreSQL con variables de entorno y un health check para asegurar que la base de datos esta lista antes de ser ejecutados los test 
+
+4. Finalmente, dentro del workflow se hace validacion de coverage en testing haciendo uso del archivo `coverage.py `con un threadshold de 90%, con el fin de garantizar que el codigo desarrollado siempre cuente con un alto nivel de cobertura en pruebas unitarias. 
+
+
 - - [merge_on_main_after_approved_pr](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/merge_on_main_after_approved_pr.yml)
+
+1. El workflow configurado dentro de este archivo es disparado cuando un pull request es creado o editado. Asegurando que sea ejecutada la ejecucion de integración continua a partir de la validacion de pruebas unitarias y cobertura de codigo. 
+
+2. Dentro del flujo de trabajo, hay un paso de validación que verifica si el pull request ha sido aprobado. Esta validación activa la ejecución de pruebas unitarias y la evaluación de la cobertura de código. Si ambas pruebas son exitosas, el código se fusiona con la rama main. De este modo, garantizamos que todo el código incorporado a main sea compatible con el existente, asegurando la calidad en términos de pruebas unitarias y cobertura.
 
 - Sprint Backlog y asignación por integrante
 
