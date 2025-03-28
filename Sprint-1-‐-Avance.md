@@ -55,7 +55,7 @@ Como se menciona anteriormente y se logra observar en la siguiente imagen, toda 
 
 ## Evidencias de avance semanal
 
---
+---
 
 ## Tablero del Proyecto
 
