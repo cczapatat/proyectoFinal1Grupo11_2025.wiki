@@ -4,7 +4,7 @@
 
 ## Configuración del ambiente de trabajo DevOps
 
-- Parametrización de integración continua / despliegue continuo:<br>
+- **Parametrización de integración continua / despliegue continuo:<br>**
 
 Se establecen dos flujos de trabajo, el primero enfoca en la validación de pruebas unitarias y cobertura de código por cada componente; el segundo se enfoca en integrar el código de una rama _feature_ o _fix_ que cuenta con una **pull request** abierto sobre la rama principal (**main**) posterior a una revisión y aprobación de un compañero diferente a quien creo el **pull request**
 
@@ -24,7 +24,22 @@ Se establecen dos flujos de trabajo, el primero enfoca en la validación de prue
 
 2. Dentro del flujo de trabajo, hay un paso de validación que verifica si el pull request ha sido aprobado. Esta validación activa la ejecución de pruebas unitarias y la evaluación de la cobertura de código. Si ambas pruebas son exitosas, el código se fusiona con la rama main. De este modo, garantizamos que todo el código incorporado a main sea compatible con el existente, asegurando la calidad en términos de pruebas unitarias y cobertura.
 
-- Sprint Backlog y asignación por integrante
+- **Sprint Backlog y asignación por integrante**
+
+Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/10)
+
+- **Commits / pullrequest**
+
+- - [Commits](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/commits/main/) sobre Main; Estos son mediantes Pull Request o son commits asociados a la configuración de los workflows de Github Actions, de igual forma se pueden explorar los commits de otras ramas.
+- - [Pull Requests](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/pulls?q=)
+
+- **Flujo de trabajo y estrategia de versionamiento**
+
+Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU, no hay commits directos sobre la rama main a menos que sean para configuración de ambientes como los workflows actions, posterior a la finalización del desarrollo se genera un pull request desde la rama feature|fix/** a main el cual es revisado y aprobado mínimo por otro miembro del equipo.
+
+Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.
+
+- **Ejecución de pruebas**
 
 ## Evidencias de avance semanal
 
