@@ -17,7 +17,13 @@
 * [Epicas a Desarrollar](https://github.com/users/cczapatat/projects/3/views/2)
 * [Historias de Usuario](https://github.com/users/cczapatat/projects/3/views/5)
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
+* [Sprint 1](https://github.com/users/cczapatat/projects/3/views/10)
 
+### Proyecto Integrador 2
+---
+# [Sprint 1 - Avance](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-2)
+
+### Proyecto Integrador 1
 ---
 # [Semana 8](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8)
 - [Documento final de arquitectura Proyecto I](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Semana-8#documento-final-de-arquitectura-proyecto-i)
