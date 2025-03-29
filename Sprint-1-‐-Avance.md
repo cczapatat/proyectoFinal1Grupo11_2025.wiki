@@ -24,22 +24,22 @@ Se establecen dos flujos de trabajo, el primero enfoca en la validación de prue
 
 2. Dentro del flujo de trabajo, hay un paso de validación que verifica si el pull request ha sido aprobado. Esta validación activa la ejecución de pruebas unitarias y la evaluación de la cobertura de código. Si ambas pruebas son exitosas, el código se fusiona con la rama main. De este modo, garantizamos que todo el código incorporado a main sea compatible con el existente, asegurando la calidad en términos de pruebas unitarias y cobertura.<br><br>
 
-- **Sprint Backlog y asignación por integrante**
+## **Sprint Backlog y asignación por integrante**
 
 Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/10)<br><br>
 
-- **Commits / pullrequest**
+## **Commits / pullrequest**
 
 - - [Commits](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/commits/main/) sobre Main; Estos son mediantes Pull Request o son commits asociados a la configuración de los workflows de Github Actions, de igual forma se pueden explorar los commits de otras ramas.
 - - [Pull Requests](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/pulls?q=)<br><br>
 
-- **Flujo de trabajo y estrategia de versionamiento**
+## **Flujo de trabajo y estrategia de versionamiento**
 
 Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU, no hay commits directos sobre la rama main a menos que sean para configuración de ambientes como los workflows actions, posterior a la finalización del desarrollo se genera un pull request desde la rama feature|fix/** a main el cual es revisado y aprobado mínimo por otro miembro del equipo.
 
 Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.<br><br>
 
-- **Ejecución de pruebas**
+## **Ejecución de pruebas**
 
 Como primer avance de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
@@ -47,7 +47,7 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 ![image](https://github.com/user-attachments/assets/8748da2f-f729-4508-8df1-58d93c284e6a)<br>
 ![image](https://github.com/user-attachments/assets/60e2959a-4088-4ea1-9f07-6f1c3860c0ac)<br><br><br>
 
-- **Peer review**
+## **Peer review**
 
 Como se menciona anteriormente y se logra observar en la siguiente imagen, toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
 ![image](https://github.com/user-attachments/assets/e9e62c04-f5c2-4c3d-946b-98ec86da1d23)<br><br>
