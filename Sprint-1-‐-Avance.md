@@ -44,7 +44,7 @@ Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor inform
 Como primer avance de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
 Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1
-![image](https://github.com/user-attachments/assets/8748da2f-f729-4508-8df1-58d93c284e6a)<br>
+![image](https://github.com/user-attachments/assets/2c78811e-139b-41b5-80b7-41002c61bb81)<br>
 ![image](https://github.com/user-attachments/assets/60e2959a-4088-4ea1-9f07-6f1c3860c0ac)<br><br><br>
 
 ## **Peer review**
