@@ -45,6 +45,7 @@ Como primer avance de ejecución se garantizan pruebas unitarias sobre los compo
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
 Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1
 ![image](https://github.com/user-attachments/assets/2c78811e-139b-41b5-80b7-41002c61bb81)<br>
+![image](https://github.com/user-attachments/assets/565da5f1-5fa1-455d-aeb8-f3682fab7ad2)<br>
 ![image](https://github.com/user-attachments/assets/60e2959a-4088-4ea1-9f07-6f1c3860c0ac)<br><br><br>
 
 ## **Peer review**
