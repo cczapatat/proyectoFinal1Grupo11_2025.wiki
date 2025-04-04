@@ -33,6 +33,10 @@ Se establecen tres flujos de trabajo, el primero enfoca en la validación de pru
 
 3. Despues dentro del workflow se realiza la clonacion del repo, hacer la configuracion del git, crear y configurar archivos de credenciales se realiza la configuración de imagenes Docker ejecutando el script  **build-images.sh** pasando como atributo la etiqueta ingresada<br><b>
 
+<img width="1237" alt="Captura de pantalla 2025-04-04 a la(s) 12 44 27 a  m" src="https://github.com/user-attachments/assets/117f0aef-c205-4cc8-bb5a-01d087e7b11f" />
+
+
+
 ## **Sprint Backlog y asignación por integrante**
 
 Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/10)<br><br>
@@ -63,7 +67,17 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 
 <br><br>
 
+### Cypress:
 Tambien se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
+
+![image (1)](https://github.com/user-attachments/assets/40d2fac0-0ae3-42c2-8a8b-a7c48bd86814)<br><br>
+![image (2)](https://github.com/user-attachments/assets/279fe025-8f58-46cc-ae12-1794ef07aff1)<br><br>
+![image](https://github.com/user-attachments/assets/254e752a-4fea-4d35-935f-d8a6c1164e7f)<br><br>
+![image (3)](https://github.com/user-attachments/assets/152c543a-d0f3-4e57-a88b-151076227e7c)<br><br>
+![image (4)](https://github.com/user-attachments/assets/b3504005-1540-4364-ad31-b9b6c1d9fa32)<br><br>
+<img width="1714" alt="Captura de pantalla 2025-04-04 a la(s) 7 34 10 a  m" src="https://github.com/user-attachments/assets/b18db13a-981d-4d83-ac87-5d27000787f7" /><br>
+
+
 
 
 ## **Peer review**
