@@ -118,7 +118,11 @@ Para el componente Web se garantizó un porcentaje de cobertura en pruebas unita
 <br><br>
 
 
-- **Retrospectiva**<br><br>
+- **Retrospectiva** [link](https://miro.com/welcomeonboard/SS9PS0ZubFEyVjMyR1N2Uk9YdUUxV211Ri9JOCtRa01kZzVCaGZzS29mcStPdnNKSVpaUHhjSHJ4YU9kRksvK1lmQXI4ZnN6TGhSQjkvd2pJSUl6UnF3cHl6aEkrRGpUNlZtYXM3b2FzTnk3NzYrNzhRd0trVnl3Z3FoMHVFQWh3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=49268548987)
+
+Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del Sprint en donde salieron varios acuerdos y oportunidades de mejora a ser tenidas en cuenta para mejorar el flujo de trabajo y colaboración:
+
+
 ---
 <br><br>
 
