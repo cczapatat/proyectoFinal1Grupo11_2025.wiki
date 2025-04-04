@@ -142,7 +142,7 @@ Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del S
 <br><br>
 
 ## Historias de usuario detalladas del Sprint 2
-* [Tablero Sprint 2 Con Historias de Usuario Detalladas]()
+* [Tablero Sprint 2 Con Historias de Usuario Detalladas](https://github.com/users/cczapatat/projects/3/views/11)
 
 ---
 
