@@ -122,6 +122,7 @@ Para el componente Web se garantizó un porcentaje de cobertura en pruebas unita
 
 Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del Sprint en donde salieron varios acuerdos y oportunidades de mejora a ser tenidas en cuenta para mejorar el flujo de trabajo y colaboración:
 
+![DAKI - Retro Sprint 1](https://github.com/user-attachments/assets/1875f6bf-a462-4035-9446-b84eac7f6b56)
 
 ---
 <br><br>
