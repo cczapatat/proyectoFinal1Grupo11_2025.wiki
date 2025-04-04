@@ -22,8 +22,9 @@
 ### Proyecto Integrador 2
 ---
 # [Sprint 1 - Entrega Final](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final)
-- [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#configuraci%C3%B3n-del-ambiente-de-trabajo-devops)
-- [Evidencias de avance semanal](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-avance-semanal---link)
+- [Evidencias de avace DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-avance-devops)
+- [Evidencias de cierre de Sprint](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-cierre-de-sprint---link-)
+- [Historias de Usuario detalladas del Sprint 2](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final)
 - [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-avance-semanal---link)
 
 
