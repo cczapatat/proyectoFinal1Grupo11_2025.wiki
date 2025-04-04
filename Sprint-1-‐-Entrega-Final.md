@@ -2,7 +2,7 @@
 
 ---
 
-## Configuración del ambiente de trabajo DevOps
+## Evidencias de avance DevOps
 
 - **Parametrización de integración continua / despliegue continuo:<br>**
 
@@ -24,6 +24,14 @@ Se establecen dos flujos de trabajo, el primero enfoca en la validación de prue
 
 2. Dentro del flujo de trabajo, hay un paso de validación que verifica si el pull request ha sido aprobado. Esta validación activa la ejecución de pruebas unitarias y la evaluación de la cobertura de código. Si ambas pruebas son exitosas, el código se fusiona con la rama main. De este modo, garantizamos que todo el código incorporado a main sea compatible con el existente, asegurando la calidad en términos de pruebas unitarias y cobertura.<br><br>
 
+- - [deployment_to_production](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/deployment_to_production.yml)
+
+1. El workflow configurado dentro de este archivo es disparado manualmente desde la interfaz de Github Actions. Para ello se esta requiriendo 2 entradas del usuario: **reason** y **tag**. El primero para dar visibilidad del motivo del despliegue y el segundo servirá como tag del despliegue
+
+2. El siguiente paso es darle accesos de escritura y realizar cambios en pull request al action de Github. 
+
+3. Despues dentro del workflow se realiza la clonacion del repo, hacer la configuracion del git, crear y configurar archivos de credenciales se realiza la configuración de imagenes Docker ejecutando el script  **build-images.sh** pasando como atributo la etiqueta ingresada<br><b>
+
 ## **Sprint Backlog y asignación por integrante**
 
 Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/10)<br><br>
@@ -39,44 +47,87 @@ Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU
 
 Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.<br><br>
 
-## **Ejecución de pruebas**
 
-Como primer avance de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
+## **Ejecución de pruebas**
+Para esta segunda semana del Sprint 1 de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
-Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1
-![image](https://github.com/user-attachments/assets/2c78811e-139b-41b5-80b7-41002c61bb81)<br>
-![image](https://github.com/user-attachments/assets/565da5f1-5fa1-455d-aeb8-f3682fab7ad2)<br>
-![image](https://github.com/user-attachments/assets/60e2959a-4088-4ea1-9f07-6f1c3860c0ac)<br><br><br>
+Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1:
+
+![Captura de pantalla 2025-04-03 a la(s) 9 33 05 p  m](https://github.com/user-attachments/assets/78e1d8cf-7dde-46da-bf63-036008fa7952)
+
+<br><br>
+
+![Captura de pantalla 2025-04-03 a la(s) 9 33 53 p  m](https://github.com/user-attachments/assets/3172b944-1751-4064-9919-fa997f7096ae)
+
+
+<br><br>
+
+Tambien se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
+
 
 ## **Peer review**
 
-Como se menciona anteriormente y se logra observar en la siguiente imagen, toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
-![image](https://github.com/user-attachments/assets/e9e62c04-f5c2-4c3d-946b-98ec86da1d23)<br><br>
+Tal como se mencionó en la semana anterior toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 30 33 p  m](https://github.com/user-attachments/assets/07c3884e-d650-43aa-ac08-6f14cd775d5f)
+<br><br>
 
 
-## Evidencias de avance semanal - [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_paradac_uniandes_edu_co/ESlabsOe4aBCmtQFjhPWWHcBbeeieqOKemmWC6zXvU-E1A?e=YG7gfv)<br>
+## Evidencias de cierre de Sprint - [Link](https://uniandes-my.sharepoint.com/:x:/r/personal/c_paradac_uniandes_edu_co/Documents/Proyecto%20II/Semana2/Entregables-Semana2.xlsx?d=wb7f8a6a294024110ac4b55eac029243e&csf=1&web=1&e=QnBfcr) <br>
 
 - **Burndown Chart**
 Como esta semana comenzamos el Sprint 1, para este sprint estimamos ejecutar **34 story points** incluyendo los 9 puntos de historia estimados que nos llevará hacer el alistamiento del ambiente. 
 
-Finalizando esta semana logramos ejecutar los **17 story points** estimados tal y como se observa en la siguiente imagen:<br><br>
+Finalizando esta semana logramos ejecutar los **17 story points** restantes del sprint que fueron estimados tal y como se observa en la siguiente imagen:<br><br>
 
-<img width="1200" alt="Captura de pantalla 2025-03-29 a la(s) 10 14 54 a  m" src="https://github.com/user-attachments/assets/39ab2601-2dcf-4140-ad9c-0b3269d86615" /><br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 21 25 p  m](https://github.com/user-attachments/assets/1ff8b2ad-1867-44c1-ad15-c27e946f332a)
+<br><br>
 
 
 - **Velocity Time Chart**
-Tal y como se mencionó previamente esta semana se tenia contemplado terminar **17 story points**. Al término de la semana se logró tal objetivo tal y como se observa en la siguiente imagen:<br><br>
-<img width="1200" alt="Captura de pantalla 2025-03-29 a la(s) 10 27 49 a  m" src="https://github.com/user-attachments/assets/c0a37f36-f1d8-40bc-b7f9-9e2128e420c9" /><br><br>
+Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar los otros **17 story points** faltantes dentro de la planeación. Al término de la semana se logró tal objetivo tal y como se observa en la siguiente imagen:<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 20 20 p  m](https://github.com/user-attachments/assets/9b3d509f-25c7-4f30-a66a-c18ab5c67ba8)
+
 
 
 - **Business Value Chart**<br><br>
-Como esta semana comenzamos el desarrollo del proyecto, el valor de negocio estimado a entregar era aproximadamente de **7,14* ya que parte del tiempo dedicado en la semana fue invertido en el alistamiento del ambiente. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar la semana: <br><br>
+En esta semana 2 del Sprint 1, el valor de negocio estimado a entregar era aproximadamente de **18,37* incrementando significativamente el valor en comparación al 7,14 entregado en la semana Anterior. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar esta semana: <br><br>
 
-<img width="1200" alt="Captura de pantalla 2025-03-29 a la(s) 10 37 07 a  m" src="https://github.com/user-attachments/assets/370ac577-53ba-4624-ac68-01a7aabd0a45" />
- 
+![Captura de pantalla 2025-04-03 a la(s) 9 19 20 p  m](https://github.com/user-attachments/assets/728b2c1e-889c-41e7-a3ad-86d5967958b6)
 
+- **Release Burndown Chart**<br><br>
+Para el proyecto en general tenemos **98 puntos de historia** de los cuales se tiene contemplado ejecutar **34 puntos de historia**. Como Se ha mencionado previamente, al entregar tal cantidad de puntos comprometidos, vamos a comenzar el Sprint 2 con **64 puntos de historia** restantes. Estimamos finalizar el Sprint 2 con **33 puntos de historia pendientes**:
+
+![Captura de pantalla 2025-04-03 a la(s) 9 48 01 p  m](https://github.com/user-attachments/assets/58dcdbd3-c813-4e23-a221-856a72eb2efd)
+
+<br><br>
+
+- **Code Coverage Chart**<br><br>
+
+Para cada unos de los componentes backend se está contemplando una cobertura en pruebas unitarias mayor al 90%. Las siguientes imagenes evidencian que el codigo desarrollado es cubierto cubriendo tal condicion: 
+
+![Captura de pantalla 2025-04-03 a la(s) 9 52 51 p  m](https://github.com/user-attachments/assets/0c347340-f68e-446b-8062-296b626750a9)<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 53 12 p  m](https://github.com/user-attachments/assets/db04cb6f-f264-4610-86e4-f684a45e435d)<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 53 43 p  m](https://github.com/user-attachments/assets/be1ce545-e98e-4bab-be9f-b31534e9ebad)<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 54 09 p  m](https://github.com/user-attachments/assets/5f5da3df-74b5-41ca-84b2-9a664d8c54b5)<br><br>
+![Captura de pantalla 2025-04-03 a la(s) 9 54 26 p  m](https://github.com/user-attachments/assets/149c3b82-fbd9-4338-9b82-6f3fbe7b1f60)<br><br><br>
+
+Para el componente Web se garantizó un porcentaje de cobertura en pruebas unitarias de por encima del **60%** tal y como se observa en la siguiente imagen:
+
+![Captura de pantalla 2025-04-03 a la(s) 10 01 02 p  m](https://github.com/user-attachments/assets/e631a011-1cc5-4983-83ce-7097fb948c07)
+<br><br>
+
+
+- **Retrospectiva**<br><br>
 ---
 <br><br>
+
+## Historias de usuario detalladas del Sprint 2
+* [Tablero Sprint 2 Con Historias de Usuario Detalladas]()
+
+---
+
+<br><br>
+
 ## Tablero del Proyecto
 
 * [Tablero Sprint 1](https://github.com/users/cczapatat/projects/3/views/10)
