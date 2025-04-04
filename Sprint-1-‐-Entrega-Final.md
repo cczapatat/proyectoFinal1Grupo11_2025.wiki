@@ -127,8 +127,6 @@ Para el componente Web se garantizó un porcentaje de cobertura en pruebas unita
 
 ---
 
-<br><br>
-
 ## Tablero del Proyecto
 
 * [Tablero Sprint 1](https://github.com/users/cczapatat/projects/3/views/10)
