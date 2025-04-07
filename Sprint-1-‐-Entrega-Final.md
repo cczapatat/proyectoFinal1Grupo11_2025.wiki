@@ -79,6 +79,10 @@ Tambien se garantiza la ejecución de pruebas E2E con Cypress para el componente
 
 
 
+### Espresso:
+Tambien se garantiza la ejecución de pruebas E2E con Espresso para el componente Mobile:
+![image](https://github.com/user-attachments/assets/d39b6c93-abcd-49ed-a8e0-6b37e5f7ae94)
+
 
 ## **Peer review**
 
