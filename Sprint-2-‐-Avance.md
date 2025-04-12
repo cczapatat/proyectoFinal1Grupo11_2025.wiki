@@ -56,12 +56,12 @@ Para esta segunda semana del Sprint 2 de ejecución se garantizan pruebas unitar
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
 Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1:
 
-[IMAGEN FINAL]
+![image](https://github.com/user-attachments/assets/4ef5cf11-fecd-4152-a918-d5633932a793)
 
 <br><br>
 
-[IMAGEN FINAL]
-
+![image](https://github.com/user-attachments/assets/65e277cc-5aeb-495e-8d56-e9ea8d1bf046)
+![image](https://github.com/user-attachments/assets/ff7758dd-59c3-453c-88b2-2fa9e59d8810)
 
 <br><br>
 
