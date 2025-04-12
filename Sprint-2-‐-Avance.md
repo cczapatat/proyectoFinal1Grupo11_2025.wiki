@@ -48,20 +48,46 @@ Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/11)<br><br
 
 Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU, no hay commits directos sobre la rama main a menos que sean para configuración de ambientes como los workflows actions, posterior a la finalización del desarrollo se genera un pull request desde la rama feature|fix/** a main el cual es revisado y aprobado mínimo por otro miembro del equipo.
 
+### Ramas creadas durante la semana
+![image](https://github.com/user-attachments/assets/61ed1bb7-dd99-4fcf-ae66-c38427f32b9f)
+
 Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.<br><br>
 
+### Historial gráfico sobre Main
+![image](https://github.com/user-attachments/assets/72f24e2b-ba40-427c-be72-1973f0ef7bd9)
+![image](https://github.com/user-attachments/assets/9fe930b4-5c92-4aa4-be24-b537ff7d9e0c)
 
 ## **Ejecución de pruebas**
 Para esta segunda semana del Sprint 2 de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
 En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
 Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 1:
 
-![image](https://github.com/user-attachments/assets/4ef5cf11-fecd-4152-a918-d5633932a793)
+### Flujo General
+![image](https://github.com/user-attachments/assets/0313a688-801a-4a0f-af96-1cadc53227e8)
 
-<br><br>
+### Componente de Store
+![image](https://github.com/user-attachments/assets/5896ba59-6b38-476f-ba8e-fef4f84ab09e)
 
-![image](https://github.com/user-attachments/assets/65e277cc-5aeb-495e-8d56-e9ea8d1bf046)
-![image](https://github.com/user-attachments/assets/ff7758dd-59c3-453c-88b2-2fa9e59d8810)
+### Componente de Products
+![image](https://github.com/user-attachments/assets/28949cd3-e7cf-4027-b2ec-f87d95ddf1c5)
+
+### Componente de Seller
+![image](https://github.com/user-attachments/assets/13dcb314-5238-48b2-809f-8fea2e6faa15)
+
+### Componente de Client
+![image](https://github.com/user-attachments/assets/12b6aa94-c473-4453-8cd0-640115063a29)
+
+### Componente de UserSessionManager
+![image](https://github.com/user-attachments/assets/247d502d-68d9-4675-9ee5-4406b8948916)
+
+### Componente de StockApi
+![image](https://github.com/user-attachments/assets/d039352a-f210-4041-b0fd-32f74d3a9259)
+
+### Componente de Order
+![image](https://github.com/user-attachments/assets/e956b0da-a701-4f5c-be92-56fbed3778ae)
+
+### Componente Web
+![image](https://github.com/user-attachments/assets/c6021196-99f5-4123-aa94-deb04ee3765c)
 
 <br><br>
 
