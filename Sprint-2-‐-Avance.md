@@ -69,6 +69,10 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 
 ![image](https://github.com/user-attachments/assets/d57db6fa-8417-446d-91d1-a63cfb5bed69)
 
+### **Deploy a Producción**
+
+
+
 ### Cypress:
 Tambien se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
 
