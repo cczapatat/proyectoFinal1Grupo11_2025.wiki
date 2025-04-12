@@ -25,7 +25,7 @@
 # [Sprint 2 - Avance](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance)
 - [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance#configuracion-del-ambiente-de-devops)
 - [Evidencias de avance semanal](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance#evidencias-de-avance-semanal---link-)
-- [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance#evidencias-de-avance-semanal---link-)
+- [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance#tablero-del-proyecto)
 
 # [Sprint 1 - Entrega Final](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final)
 - [Evidencias de Avance DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-avance-devops)
