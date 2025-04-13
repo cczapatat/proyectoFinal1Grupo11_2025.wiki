@@ -102,13 +102,8 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 ### Cypress:
 También se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
 
-[IMAGENES]
-
-
-
-### Espresso:
-Tambien se garantiza la ejecución de pruebas E2E con Espresso para el componente Mobile:
-[IMAGEN]
+#### Edición de un Producto
+![image](https://github.com/user-attachments/assets/83539b41-2125-49f5-bde4-45953ece6060)
 
 
 ## **Peer review**
