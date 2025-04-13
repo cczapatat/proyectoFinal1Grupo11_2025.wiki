@@ -105,6 +105,9 @@ También se garantiza la ejecución de pruebas E2E con Cypress para el component
 #### Edición de un Producto
 ![image](https://github.com/user-attachments/assets/83539b41-2125-49f5-bde4-45953ece6060)
 
+#### Listar clientes de un vendedor
+![image](https://github.com/user-attachments/assets/a2864e61-a4bd-4988-b32e-0c051ed90392)
+
 
 ## **Peer review**
 
