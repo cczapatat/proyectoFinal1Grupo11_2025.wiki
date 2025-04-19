@@ -109,6 +109,11 @@ También se garantiza la ejecución de pruebas E2E con Cypress para el component
 ![image](https://github.com/user-attachments/assets/a2864e61-a4bd-4988-b32e-0c051ed90392)
 
 
+### Espresso:
+También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile en la creación de una orden:
+![image](https://github.com/user-attachments/assets/c44ac89b-b320-4266-821b-daf291495f09)
+
+
 ## **Peer review**
 
 Tal como se mencionó en la semana anterior toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
