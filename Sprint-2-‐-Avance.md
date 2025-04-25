@@ -108,6 +108,8 @@ También se garantiza la ejecución de pruebas E2E con Cypress para el component
 #### Listar clientes de un vendedor
 ![image](https://github.com/user-attachments/assets/a2864e61-a4bd-4988-b32e-0c051ed90392)
 
+#### Asociar clientes a un vendedor
+![image](https://github.com/user-attachments/assets/caf7b0c3-3b53-4411-a04b-d6fe84e7e5be)
 
 ### Espresso:
 También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile en la creación de una orden:
