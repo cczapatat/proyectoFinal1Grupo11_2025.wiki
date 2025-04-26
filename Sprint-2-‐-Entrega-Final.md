@@ -53,7 +53,10 @@ Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU
 Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.<br><br>
 
 ### Historial gráfico sobre Main
-[IMAGENES]
+<img width="1456" alt="image" src="https://github.com/user-attachments/assets/9c6cf156-bb46-488e-91d0-23aad604a993" />
+<img width="1453" alt="image" src="https://github.com/user-attachments/assets/6f4ef230-0528-4178-9909-25492f121819" />
+<img width="1454" alt="image" src="https://github.com/user-attachments/assets/d157aa7b-6886-4f0b-9eb4-cb3e1bd89e4f" />
+<img width="1457" alt="image" src="https://github.com/user-attachments/assets/8e15be33-8db4-4bc5-9768-45d335f882a2" />
 
 ## **Ejecución de pruebas**
 Para esta segunda semana del Sprint 2 de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
