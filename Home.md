@@ -24,8 +24,8 @@
 
 # [Sprint 2 - Entrega Final](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final)
 - [Evidencias de Avance DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final#evidencias-de-avance-devops)
-- [Evidencias de cierre de Sprint](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final#evidencias-de-avance-devops)
-- [Historias de Usuario detalladas del Sprint 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final#evidencias-de-avance-devops)
+- [Evidencias de cierre de Sprint](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final#evidencias-de-cierre-de-sprint---link-)
+- [Historias de Usuario detalladas del Sprint 3](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Entrega-Final#historias-de-usuario-detalladas-del-sprint-3)
 - [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-1-%E2%80%90-Entrega-Final#evidencias-de-avance-semanal---link)
 
 # [Sprint 2 - Avance](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-2-%E2%80%90-Avance)
