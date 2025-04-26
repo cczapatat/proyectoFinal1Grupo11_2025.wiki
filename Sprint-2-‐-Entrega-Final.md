@@ -81,22 +81,23 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 También se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
 
 #### Modificar un producto individual
-[IMAGE]
+<img width="1660" alt="image" src="https://github.com/user-attachments/assets/705f9df2-ac1b-4dae-9891-ab90762485f0" />
 
 #### Listar clientes asignados a  un vendedor
-[IMAGE]
+<img width="1667" alt="image" src="https://github.com/user-attachments/assets/199c9e5b-6b6a-4ff3-9eb1-9c3d8d23a618" />
 
 #### Asignar productos a bodega
-[IMAGE]
+<img width="1665" alt="image" src="https://github.com/user-attachments/assets/b9ec465e-0eb1-4695-8a53-c37486efec6c" />
 
-#### Cargar Multiples Productos
-[IMAGE]
+#### Cargar Múltiples Productos
+<img width="1667" alt="image" src="https://github.com/user-attachments/assets/0495f440-4daa-499c-bd95-34069ac222ac" />
 
 #### Asignar Vendedor a Cliente
-[IMAGE]
+<img width="1663" alt="image" src="https://github.com/user-attachments/assets/3001e79f-ccda-458b-a228-ae01c8966e53" />
 
-#### Crear Pedido Por Parte del Cliente
-[IMAGE]
+#### Crear Pedido Por Parte del Vendedor
+<img width="1668" alt="image" src="https://github.com/user-attachments/assets/7aba4358-2fb8-495f-b90a-67e90157a9bb" />
+<img width="1672" alt="image" src="https://github.com/user-attachments/assets/730d7735-0f68-4e27-894e-44aa5c485ed8" />
 
 
 ### Espresso:
