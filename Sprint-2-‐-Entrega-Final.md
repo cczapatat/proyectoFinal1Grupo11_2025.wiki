@@ -192,7 +192,7 @@ Para cada unos de los componentes backend se está contemplando una cobertura en
 
 
 
-### Componente de StockApi
+### Componente de Videos Api
 <img width="1665" alt="Captura de pantalla 2025-04-25 a la(s) 11 08 15 p  m" src="https://github.com/user-attachments/assets/c3910ed2-d866-4889-b3b6-98e90cbe8073" />
 
 
