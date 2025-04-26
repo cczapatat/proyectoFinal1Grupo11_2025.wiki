@@ -33,8 +33,6 @@ Se establecen tres flujos de trabajo, el primero enfoca en la validación de pru
 
 3. Despues dentro del workflow se realiza la clonacion del repo, hacer la configuracion del git, crear y configurar archivos de credenciales se realiza la configuración de imagenes Docker ejecutando el script  **build-images.sh** pasando como atributo la etiqueta ingresada<br><b>
 
-[IMAGEN]
-
 
 ## **Sprint Backlog y asignación por integrante**
 
@@ -69,10 +67,11 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 <br><br>
 
 ### **Aprobación de Pull Request**
-<img width="1331" alt="Captura de pantalla 2025-04-25 a la(s) 11 22 30 p  m" src="https://github.com/user-attachments/assets/e962ff3a-a6a0-4bc2-9f42-ab857efa4e5e" />
-
+![image](https://github.com/user-attachments/assets/d57db6fa-8417-446d-91d1-a63cfb5bed69)
 
 ### **Deploy a Producción**
+<img width="1321" alt="Captura de pantalla 2025-04-26 a la(s) 1 16 53 a  m" src="https://github.com/user-attachments/assets/d1f09d7d-ff6e-4725-8b88-48aa20c6f074" /> <br><br>
+
 
 
 ### Cypress:
