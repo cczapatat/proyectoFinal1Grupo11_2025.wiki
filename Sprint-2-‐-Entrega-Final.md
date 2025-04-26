@@ -109,7 +109,7 @@ Tal como se mencionó en la semana anterior toda funcionalidad antes de ser inte
 <br><br>
 
 
-## Evidencias de Cierre de Spront - [Link]() <br>
+## Evidencias de Cierre de Sprint - [Link]() <br>
 
 - **Burndown Chart**<br><br>
 Para el Sprint 2, estimamos ejecutar en total **32 story points**. Finalizando esta semana logramos ejecutar lo **19 story points** restantes. Esto se observa en la siguiente imagen:<br><br>
