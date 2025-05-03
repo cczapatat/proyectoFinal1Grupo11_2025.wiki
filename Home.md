@@ -18,6 +18,8 @@
 * [Historias de Usuario](https://github.com/users/cczapatat/projects/3/views/5)
 * [Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
 * [Sprint 1](https://github.com/users/cczapatat/projects/3/views/10)
+* [Sprint 2](https://github.com/users/cczapatat/projects/3/views/11)
+* [Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
 
 ### Proyecto Integrador 2
 ---
