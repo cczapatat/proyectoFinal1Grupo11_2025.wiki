@@ -37,7 +37,7 @@ Se establecen tres flujos de trabajo, el primero enfoca en la validación de pru
 
 ## **Sprint Backlog y asignación por integrante**
 
-Tablero: [Enlace](https://github.com/users/cczapatat/projects/3/views/13)<br><br>
+**Tablero**: [Enlace](https://github.com/users/cczapatat/projects/3/views/13)<br><br>
 
 ## **Commits / pullrequest**
 
