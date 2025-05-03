@@ -131,9 +131,14 @@ También se garantiza la ejecución de pruebas E2E con Cypress para el component
 ![Captura de pantalla 2025-05-03 a la(s) 7 26 22 a  m](https://github.com/user-attachments/assets/99b300cf-1c69-48aa-a94e-78b105371b94)
 
 ### Espresso:
-También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile:
+También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile en listar los clientes de un vendedor:
+![TestListarClientesVendedorMobile](https://github.com/user-attachments/assets/03540c45-ba30-4858-992c-f2c312edc9e3)
 
-// TODO
+También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile en crear recomendación de productos por video de tienda:
+![CreaRecomendacionTest](https://github.com/user-attachments/assets/0c440e1f-0ad3-4adf-baa3-ad8c33e0347b)
+
+
+
 
 ## **Peer review**
 
