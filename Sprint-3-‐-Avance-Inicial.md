@@ -128,7 +128,8 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 ### Cypress:
 También se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
 
-// TODO
+![Captura de pantalla 2025-05-03 a la(s) 7 26 22 a  m](https://github.com/user-attachments/assets/99b300cf-1c69-48aa-a94e-78b105371b94)
+
 
 ### Espresso:
 También se garantiza la ejecución de pruebas E2E con Expresso para el componente mobile:
