@@ -130,7 +130,7 @@ También se garantiza la ejecución de pruebas E2E con Cypress para el component
 ![image](https://github.com/user-attachments/assets/286757a3-ff14-4cfc-bc06-b77c6861d42b)
 
 #### Modificar múltiples productos
-// TODO
+![image](https://github.com/user-attachments/assets/25c82fcd-8716-482e-8d95-b97ef0c1799f)
 
 ### Espresso:
 También se garantiza la ejecución de pruebas E2E con Expresso.
