@@ -23,6 +23,10 @@
 
 ### Proyecto Integrador 2
 ---
+# [Sprint 3 - Avance Intermedio](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio)
+- [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio#configuraci%C3%B3n-del-ambiente-de-devops)
+- [Evidencias de avance semanal](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio#evidencias-de-avance-semanal---link-)
+- [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio#tablero-del-proyecto)
 
 # [Sprint 3 - Avance Inicial](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Inicial)
 - [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Inicial#configuraci%C3%B3n-del-ambiente-de-devops)
