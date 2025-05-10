@@ -152,7 +152,7 @@ Tal como se mencionó en la semana anterior toda funcionalidad antes de ser inte
 - **Burndown Chart**
 Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los primeros **16 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
 
-![image](https://github.com/user-attachments/assets/9620daaa-1b7c-4be1-8594-77399a19e6fb)
+![image](https://github.com/user-attachments/assets/d4b9122f-f0fc-436c-9971-85d032bd78e6)
 
 <br><br>
 
