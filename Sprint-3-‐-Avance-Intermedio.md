@@ -148,16 +148,16 @@ Tal como se mencionó en la semana anterior toda funcionalidad antes de ser inte
 ## Evidencias de Avance Semanal - [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_paradac_uniandes_edu_co/EeJQ1kXSE6FDgQ0KxFCpX9ABzkqn6Xs9szs8TToP_FqICg?e=lYZlQ3) <br>
 
 - **Burndown Chart**
-Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los segundos **6 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
+Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los segundos **11 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
 
-![image](https://github.com/user-attachments/assets/c638f349-4f1d-41e8-a377-0431feb032ec)
+![image](https://github.com/user-attachments/assets/1f8884b7-27ae-436b-85e7-709594b5b390)
 
 <br><br>
 
 - **Velocity Time Chart**
-Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar **6 story points** lo cual se llevo con éxito. Esto se puede observar en la siguiente imagen:<br><br>
+Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar **11 story points** lo cual se llevo con éxito. Esto se puede observar en la siguiente imagen:<br><br>
 
-![image](https://github.com/user-attachments/assets/6c6738f2-d330-487b-a313-86832de39e1b)
+![image](https://github.com/user-attachments/assets/328dea58-a2ea-4d3c-837c-ba811bacd5b8)
 
 - **Business Value Chart**<br><br>
 En esta semana 2 del Sprint 3, el valor de negocio estimado a entregar era aproximadamente de **11,23** para lograr un total acumulado **85,71**. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar esta semana: <br><br>
