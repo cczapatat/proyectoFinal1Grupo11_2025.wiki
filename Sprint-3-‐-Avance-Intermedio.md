@@ -138,9 +138,6 @@ También se garantiza la ejecución de pruebas E2E con Expresso.
 #### Crear recomendación de productos por video de tienda:
 ![CreaRecomendacionTest](https://github.com/user-attachments/assets/0c440e1f-0ad3-4adf-baa3-ad8c33e0347b)
 
-#### Consulta de rutas de visita por fecha
-// TODO
-
 ## **Peer review**
 
 Tal como se mencionó en la semana anterior toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
