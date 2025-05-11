@@ -139,7 +139,8 @@ También se garantiza la ejecución de pruebas E2E con Expresso.
 ![CreaRecomendacionTest](https://github.com/user-attachments/assets/0c440e1f-0ad3-4adf-baa3-ad8c33e0347b)
 
 #### Consulta de rutas de visita por fecha
-// TODO
+![image](https://github.com/user-attachments/assets/68c6f21a-b650-4f94-9ac8-fdd3cb8cc8ae)
+
 
 ## **Peer review**
 
