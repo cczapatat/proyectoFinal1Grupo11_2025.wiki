@@ -108,58 +108,87 @@
 
 
 ### 5.2 Listar Visitas
-**Funcionalidades**:
-- Filtrar por fecha/rango
-- Ver detalle completo
-- Exportar reporte (PDF/Excel)
+**Procedimiento**:
+1. Seleccionar en el menú de navegación la opción Listar visitas
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 10: Menú de navegación*
+2. Despliegue de las visitas realizadas en el día(Se despliegan las visitas del mismo dia)
+![Screenshot_2025-05-14-22-17-13-626_com smartstock myapplication](https://github.com/user-attachments/assets/fc11295e-ad9c-4fdf-a764-0295651a23b7)
+*Figura 11: Visitas realizadas*
 
 ## 6. Módulo de Productos
 ### 6.1 Consultar Productos
 **Procedimiento**:
-1. Acceder a menú "Productos"
-2. Buscar por código/descripción
-3. Ver stock disponible
-4. Ver precios y promociones
-
-![Consulta de productos](images/products.jpg)
+1. Seleccionar en el menú de navegación la opción Consultar Productos
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 12: Menú de navegación*
+2. Buscar por bodega y producto
+![Screenshot_2025-05-14-19-46-59-248_com smartstock myapplication](https://github.com/user-attachments/assets/a1578f15-cc2f-4018-bad0-a2f311ad25e2)
+*Figura 13: Selección de bodega y producto
+3. Ver stock disponible presionando buscar producto
+![Screenshot_2025-05-14-19-47-02-419_com smartstock myapplication](https://github.com/user-attachments/assets/1506638f-7927-4058-985c-c11321406bb2)
+*Figura 14: Producto con stock registrado
+5. Ver mensaje sin Stock
+![Screenshot_2025-05-14-19-47-15-058_com smartstock myapplication](https://github.com/user-attachments/assets/4a1907c8-e8f5-43c8-bd6c-0b1da7edebd5)
+*Figura 14: Producto Sin stock registrado
+6. Volver al menú principal al presionar volver
 
 ## 7. Proceso de Pedidos
 ### 7.1 Crear Pedido
 **Flujo completo**:
-1. Seleccionar cliente
-2. Agregar productos al carrito
+1. Seleccionar en el menú de navegación la opción Crear Pedido
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 15: Menú de navegación*
+2. Seleccionar cliente y fecha de entrega y tipo de pago
+![Screenshot_2025-05-14-22-59-13-531_com smartstock myapplication](https://github.com/user-attachments/assets/50e7b6d7-f841-4f16-8611-2dfff179dc25)
+*Figura 16: Selección de campos inicial*
+2. Agregar productos al carrito presionando el botón, selecciona producto
+![Screenshot_2025-05-14-22-59-22-139_com smartstock myapplication](https://github.com/user-attachments/assets/ff35a610-3b66-4c42-bcee-e1de420ddd5f)
+*Figura 17: Selección de productos con cantidad*
 3. Especificar cantidades
-4. Aplicar descuentos (si aplica)
-5. Confirmar pedido
-6. Generar comprobante
-
+4. Revisar pedido
+![Screenshot_2025-05-14-22-59-34-368_com smartstock myapplication](https://github.com/user-attachments/assets/5d175cf6-b55e-4335-861e-90f7fc5b16cf)
+*Figura 17: Revisión de pedido*
+6. Generar pedido presionando crear y confirmación
+![Screenshot_2025-05-14-22-59-41-005_com smartstock myapplication](https://github.com/user-attachments/assets/9685b6cd-449f-4ca0-8419-287719ebfd0d)
+*Figura 18: Mensaje confirmación*
 **Validaciones**:
-- Stock mínimo
-- Límite de crédito
+- Si el producto tiene stock igual a 0 no se puede agregar a la orden.
+- Se recibe un mensaje de confirmación si el pedido fue creado exitosamente.
 
 ## 8. Multimedia
 ### 8.1 Cargar Video
 **Instrucciones**:
-1. Seleccionar opción "Adjuntar video"
-2. Grabar nuevo o seleccionar existente
-3. Comprimir archivo (automático)
-4. Subir al servidor
+1. Seleccionar en el menú de navegación la opción Cargar video
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 19: Menú de navegación*
+2. Seleccionar cliente y fecha del video
+2. Grabar nuevo video o seleccionar existente
+3. Confirmación video precargado
+![Screenshot_2025-05-14-19-48-08-080_com smartstock myapplication](https://github.com/user-attachments/assets/23a4d621-3a4f-44a0-acf3-f0a888dfb78f)
+*Figura 20: Confirmación precarga video*
+4. Subir al servidor presionando Cargar
+![Screenshot_2025-05-14-19-48-15-381_com smartstock myapplication](https://github.com/user-attachments/assets/e119427f-113c-4d60-a224-b4548b792142)
+*Figura 20: Confirmación carga de video*
+
 
 **Especificaciones técnicas**:
-- Duración máxima: X min
+- Duración máxima: 2 min
 - Formato: MP4
-- Tamaño máximo: XX MB
+- Tamaño máximo: 20 MB
 
 ## 9. Configuración y Seguridad
 ### 9.1 Cerrar Sesión
 **Procedimiento**:
-1. Acceder a menú perfil
+1. Seleccionar en el menú de navegación la opción Cerrar sesión
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 2. Seleccionar "Cerrar sesión"
 3. Confirmar acción
+4. visualiza pantalla de inicio de sesión
+![Screenshot_2025-05-14-21-59-27-444_com smartstock myapplication](https://github.com/user-attachments/assets/a5c9c2c8-8ad6-4bd7-904d-52306feac93a)
 
 **Notas de seguridad**:
-- Sesión expira después de X minutos inactivo
-- Registro de actividades en bitácora
+- Sesión expira después de 10 minutos inactivo
 
 ## 10. Solución de Problemas
 **Problemas comunes**:
@@ -172,4 +201,4 @@
 - Horarios de asistencia
 - Glosario de términos técnicos
 
-**Última actualización**: [Fecha]
+**Última actualización**: [14-05-2025]
