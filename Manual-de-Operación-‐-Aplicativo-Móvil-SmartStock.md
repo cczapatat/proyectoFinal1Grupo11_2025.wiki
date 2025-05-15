@@ -37,7 +37,10 @@
 ### 3.1 Login
 **Procedimiento**:
 1. Ingresar usuario y contraseña
-![Screenshot_2025-05-14-19-49-39-800_com smartstock myapplication](https://github.com/user-attachments/assets/f0dca8b9-c458-45a9-b1da-f9c0fc908246)
+<img src="https://github.com/user-attachments/assets/f0dca8b9-c458-45a9-b1da-f9c0fc908246" 
+     alt="Captura de pantalla" 
+     width="300" 
+     style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 
 2. Presionar botón "Iniciar sesión"
 3. Validación de credenciales
