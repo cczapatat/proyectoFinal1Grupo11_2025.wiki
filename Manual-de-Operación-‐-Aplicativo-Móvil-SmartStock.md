@@ -37,6 +37,7 @@
 ### 3.1 Login
 **Procedimiento**:
 1. Ingresar usuario y contraseña
+<br>
 <img src="https://github.com/user-attachments/assets/f0dca8b9-c458-45a9-b1da-f9c0fc908246" 
      alt="Captura de pantalla" 
      width="300" 
@@ -44,6 +45,7 @@
 <br>
 2. Presionar botón "Iniciar sesión"
 3. Validación de credenciales
+<br>
 <img src="https://github.com/user-attachments/assets/5e62f0d9-e8f9-46fe-9597-4e83540945fb" 
      alt="Captura de pantalla" 
      width="300" 
@@ -59,6 +61,7 @@
 **Procedimiento**:
 1. Despliegue de clientes asignados
 2. Datos disponibles (Nombre, tipo cliente, dirección)
+<br>
 <img src="https://github.com/user-attachments/assets/1daa74cb-2bfd-40e4-86e5-c9fb5d0446be" 
      alt="Captura de pantalla" 
      width="300" 
@@ -68,6 +71,7 @@
 ### 4.2 Crear Cliente
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Crear Cliente
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 3: Menú de navegación*
@@ -79,6 +83,7 @@
 2.5 Seleccionar tipo del cliente(Supermercado, tienda de barrio)
 2.6 Seleccionar zona del cliente(Sur,Norte,Este,Oeste,Centro,Noreste,Noroeste,Sureste,Suroeste)
 3. Confirmar creación con el botón crear.
+<br>
 <img src="https://github.com/user-attachments/assets/d5a347b2-de6b-4c78-8788-cf54bf1a7d0d" 
      alt="Captura de pantalla" 
      width="300" 
@@ -86,6 +91,7 @@
 <br>
 *Figura 4: Datos diligenciados*
 4. Mensaje de confirmación
+<br>
 <img src="https://github.com/user-attachments/assets/e141b9c7-fa78-4e18-84a6-c9a31013e7d6" 
      alt="Captura de pantalla" 
      width="300" 
@@ -108,6 +114,7 @@
 ### 5.1 Registrar Visita
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Registrar visita
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 6: Menú de navegación*
@@ -121,6 +128,7 @@
 *Figura 7: Visita diligenciada*
 3. Presionar "Agregar productos"
 4. Ingresar productos mostrados en la visita
+<br>
 <img src="https://github.com/user-attachments/assets/c4c2e91f-e90f-443f-884a-3f6610400167" 
      alt="Captura de pantalla" 
      width="300" 
@@ -128,6 +136,7 @@
 <br>
 *Figura 8: Productos de la visita*
 6. Confirmar registro presionando Crear
+<br>
 <img src="https://github.com/user-attachments/assets/54861432-0c83-4a8c-b4fd-287a5383c151" 
      alt="Captura de pantalla" 
      width="300" 
@@ -135,6 +144,7 @@
 <br>
 *Figura 9: Visita diligenciada con productos*
 7. Mensaje confirmación
+<br>
 <img src="https://github.com/user-attachments/assets/d3ab8265-6bf2-468e-8f69-becca82bf3e1" 
      alt="Captura de pantalla" 
      width="300" 
@@ -145,10 +155,12 @@
 ### 5.2 Listar Visitas
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Listar visitas
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 11: Menú de navegación*
 2. Despliegue de las visitas realizadas en el día(Se despliegan las visitas del mismo dia)
+<br>
 <img src="https://github.com/user-attachments/assets/fc11295e-ad9c-4fdf-a764-0295651a23b7" 
      alt="Captura de pantalla" 
      width="300" 
@@ -160,10 +172,12 @@
 ### 6.1 Consultar Productos
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Consultar Productos
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 13: Menú de navegación*
 2. Buscar por bodega y producto
+<br>
 <img src="https://github.com/user-attachments/assets/a1578f15-cc2f-4018-bad0-a2f311ad25e2" 
      alt="Captura de pantalla" 
      width="300" 
@@ -171,6 +185,7 @@
 <br>
 *Figura 14: Selección de bodega y producto
 3. Ver stock disponible presionando buscar producto
+<br>
 <img src="https://github.com/user-attachments/assets/1506638f-7927-4058-985c-c11321406bb2" 
      alt="Captura de pantalla" 
      width="300" 
@@ -178,6 +193,7 @@
 <br>
 *Figura 15: Producto con stock registrado
 5. Ver mensaje sin Stock
+<br>
 <img src="https://github.com/user-attachments/assets/4a1907c8-e8f5-43c8-bd6c-0b1da7edebd5" 
      alt="Captura de pantalla" 
      width="300" 
@@ -190,10 +206,12 @@
 ### 7.1 Crear Pedido
 **Flujo completo**:
 1. Seleccionar en el menú de navegación la opción Crear Pedido
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 17: Menú de navegación*
 2. Seleccionar cliente y fecha de entrega y tipo de pago
+<br>
 <img src="https://github.com/user-attachments/assets/50e7b6d7-f841-4f16-8611-2dfff179dc25" 
      alt="Captura de pantalla" 
      width="300" 
@@ -201,6 +219,7 @@
 <br>
 *Figura 18: Selección de campos inicial*
 2. Agregar productos al carrito presionando el botón, selecciona producto
+<br>
 <img src="https://github.com/user-attachments/assets/ff35a610-3b66-4c42-bcee-e1de420ddd5f" 
      alt="Captura de pantalla" 
      width="300" 
@@ -209,6 +228,7 @@
 *Figura 19: Selección de productos con cantidad*
 3. Especificar cantidades
 4. Revisar pedido
+<br>
 <img src="https://github.com/user-attachments/assets/5d175cf6-b55e-4335-861e-90f7fc5b16cf" 
      alt="Captura de pantalla" 
      width="300" 
@@ -216,6 +236,7 @@
 <br>
 *Figura 20: Revisión de pedido*
 6. Generar pedido presionando crear y confirmación
+<br>
 <img src="https://github.com/user-attachments/assets/9685b6cd-449f-4ca0-8419-287719ebfd0d" 
      alt="Captura de pantalla" 
      width="300" 
@@ -230,12 +251,14 @@
 ### 8.1 Cargar Video
 **Instrucciones**:
 1. Seleccionar en el menú de navegación la opción Cargar video
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 22: Menú de navegación*
 2. Seleccionar cliente y fecha del video
 2. Grabar nuevo video o seleccionar existente
 3. Confirmación video precargado
+<br>
 <img src="https://github.com/user-attachments/assets/23a4d621-3a4f-44a0-acf3-f0a888dfb78f" 
      alt="Captura de pantalla" 
      width="300" 
@@ -243,6 +266,7 @@
 <br>
 *Figura 23: Confirmación precarga video*
 4. Subir al servidor presionando Cargar
+<br>
 <img src="https://github.com/user-attachments/assets/e119427f-113c-4d60-a224-b4548b792142" 
      alt="Captura de pantalla" 
      width="300" 
@@ -259,6 +283,7 @@
 ### 9.1 Cerrar Sesión
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Cerrar sesión
+<br>
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 25: Menú de navegación*
@@ -266,6 +291,7 @@
 2. Seleccionar "Cerrar sesión"
 3. Confirmar acción
 4. visualiza pantalla de inicio de sesión
+<br>
 <img src="https://github.com/user-attachments/assets/a5c9c2c8-8ad6-4bd7-904d-52306feac93a" 
      alt="Captura de pantalla" 
      width="300" 
