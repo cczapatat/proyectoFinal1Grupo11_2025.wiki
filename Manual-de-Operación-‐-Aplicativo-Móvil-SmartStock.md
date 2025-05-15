@@ -37,47 +37,75 @@
 ### 3.1 Login
 **Procedimiento**:
 1. Ingresar usuario y contraseña
-2. Presionar botón "Ingresar"
+![Screenshot_2025-05-14-19-49-39-800_com smartstock myapplication](https://github.com/user-attachments/assets/f0dca8b9-c458-45a9-b1da-f9c0fc908246)
+
+2. Presionar botón "Iniciar sesión"
 3. Validación de credenciales
 
-![Pantalla de Login](images/login.jpg)  
-*Figura 1: Interfaz de autenticación*
+![Screenshot_2025-05-14-21-59-27-444_com smartstock myapplication](https://github.com/user-attachments/assets/5e62f0d9-e8f9-46fe-9597-4e83540945fb)*Figura 1: Interfaz de autenticación*
 
 **Notas**:
-- Reestablecer contraseña mediante [procedimiento]
-- Bloqueo después de X intentos fallidos
+- Si el inicio de sesión es satisfactorio se vera un mensaje de Bienvenida
 
 ## 4. Módulo de Clientes
 ### 4.1 Lista de Clientes
 **Procedimiento**:
 1. Despliegue de clientes asignados
-2. Filtros disponibles (zona, tipo cliente)
-3. Búsqueda por nombre
+2. Datos disponibles (Nombre, tipo cliente, dirección)
 
-![Listado de clientes](images/client_list.jpg)
-
+![Screenshot_2025-05-14-21-59-45-610_com smartstock myapplication](https://github.com/user-attachments/assets/1daa74cb-2bfd-40e4-86e5-c9fb5d0446be)
+*Figura 2: Lista de clientes*
 ### 4.2 Crear Cliente
 **Procedimiento**:
-1. Seleccionar ➕ en barra superior
+1. Seleccionar en el menú de navegación la opción Crear Cliente
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 3: Menú de navegación*
 2. Completar formulario obligatorio
-3. Adjuntar documentos (opcional)
-4. Confirmar creación
+2.1 Diligenciar nombre del cliente
+2.2 Diligenciar dirección del cliente
+2.3 Diligenciar telefono del cliente
+2.4 Diligenciar correo electronico del cliente
+2.5 Seleccionar tipo del cliente(Supermercado, tienda de barrio)
+2.6 Seleccionar zona del cliente(Sur,Norte,Este,Oeste,Centro,Noreste,Noroeste,Sureste,Suroeste)
+3. Confirmar creación con el botón crear.
+![Screenshot_2025-05-14-22-12-16-616_com smartstock myapplication](https://github.com/user-attachments/assets/d5a347b2-de6b-4c78-8788-cf54bf1a7d0d)
+*Figura 4: Datos diligenciados*
+4. Mensaje de confirmación
+![Screenshot_2025-05-14-22-12-25-088_com smartstock myapplication](https://github.com/user-attachments/assets/e141b9c7-fa78-4e18-84a6-c9a31013e7d6)
+*Figura 5: Mensaje confirmación*
 
 **Campos obligatorios**:
 - Nombre comercial
+- Dirección
+- Telefono(formato telefono)
+- Correo Electronico(formato email)
 - Tipo de cliente
-- Geolocalización
+- Zona
+
+**Nota**
+- Clave por defecto del cliente creado mediante el aplicativo smarstock es 1234567
 
 ## 5. Módulo de Visitas
 ### 5.1 Registrar Visita
 **Procedimiento**:
+1. Seleccionar en el menú de navegación la opción Registrar visita
+![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+*Figura 6: Menú de navegación*
 1. Seleccionar cliente de la lista
-2. Presionar "Registrar visita"
-3. Ingresar observaciones
-4. Adjuntar evidencias (fotos/video)
-5. Confirmar registro
+2. Diligenciar descripción de la visita.
+![Screenshot_2025-05-14-22-16-46-950_com smartstock myapplication](https://github.com/user-attachments/assets/801a15f8-a8e6-43bc-a916-49758b5f94fa)
+*Figura 7: Visita diligenciada*
+3. Presionar "Agregar productos"
+4. Ingresar productos mostrados en la visita
+![Screenshot_2025-05-14-22-16-52-755_com smartstock myapplication](https://github.com/user-attachments/assets/c4c2e91f-e90f-443f-884a-3f6610400167)
+*Figura 8: Productos de la visita*
+6. Confirmar registro presionando Crear
+![Screenshot_2025-05-14-22-16-57-583_com smartstock myapplication](https://github.com/user-attachments/assets/54861432-0c83-4a8c-b4fd-287a5383c151)
+*Figura 8: Visita diligenciada con productos*
+7. Mensaje confirmación
+![Screenshot_2025-05-14-22-17-04-761_com smartstock myapplication](https://github.com/user-attachments/assets/d3ab8265-6bf2-468e-8f69-becca82bf3e1)
+*Figura 9: Mensaje confirmación*
 
-![Formulario visita](images/visit_form.jpg)
 
 ### 5.2 Listar Visitas
 **Funcionalidades**:
