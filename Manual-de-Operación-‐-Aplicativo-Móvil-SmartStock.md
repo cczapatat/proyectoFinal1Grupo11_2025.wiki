@@ -68,6 +68,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 2: Lista de clientes*
+
 ### 4.2 Crear Cliente
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Crear Cliente
