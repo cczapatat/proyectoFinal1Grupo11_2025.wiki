@@ -1,5 +1,3 @@
-# Manual de Operación - Aplicativo Móvil SmartStock
-
 ## 1. Introducción
 **SmartStock** es una solución móvil integral diseñada para potenciar la gestión comercial de equipos de ventas en terreno y permite a los clientes gestionar sus pedidos y consultar productos. La aplicación centraliza las siguientes operaciones clave:  
 
