@@ -177,3 +177,13 @@ En esta semana 2 del Sprint 3, el valor de negocio estimado a entregar era aprox
 
 * [Tablero Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
 * [Plan de Trabajo](https://github.com/users/cczapatat/projects/3/views/7)
+
+
+---
+
+## Accesibilidad
+
+* Se utiliza la prueba de accesibilidad de Android y se realizan las siguientes mejoras para el aplicativo mobile:
+![image](https://github.com/user-attachments/assets/67cfb245-f1a3-4fef-8d07-06e3a1f3bcaa)
+![image](https://github.com/user-attachments/assets/60bbe5bb-b096-4f78-80df-4ff23385464d)
+![image](https://github.com/user-attachments/assets/6aca3711-bcb5-4fc7-b4b7-3534b59e221c)
