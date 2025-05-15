@@ -76,6 +76,7 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 3: Menú de navegación*
+
 2. Completar formulario obligatorio
 2.1 Diligenciar nombre del cliente
 2.2 Diligenciar dirección del cliente
@@ -91,6 +92,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 4: Datos diligenciados*
+
 4. Mensaje de confirmación
 <br>
 <img src="https://github.com/user-attachments/assets/e141b9c7-fa78-4e18-84a6-c9a31013e7d6" 
@@ -119,14 +121,17 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 6: Menú de navegación*
+
 1. Seleccionar cliente de la lista
 2. Diligenciar descripción de la visita.
+<br>
 <img src="https://github.com/user-attachments/assets/801a15f8-a8e6-43bc-a916-49758b5f94fa" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 7: Visita diligenciada*
+
 3. Presionar "Agregar productos"
 4. Ingresar productos mostrados en la visita
 <br>
@@ -136,6 +141,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 8: Productos de la visita*
+
 6. Confirmar registro presionando Crear
 <br>
 <img src="https://github.com/user-attachments/assets/54861432-0c83-4a8c-b4fd-287a5383c151" 
@@ -144,6 +150,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 9: Visita diligenciada con productos*
+
 7. Mensaje confirmación
 <br>
 <img src="https://github.com/user-attachments/assets/d3ab8265-6bf2-468e-8f69-becca82bf3e1" 
@@ -160,6 +167,7 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 11: Menú de navegación*
+
 2. Despliegue de las visitas realizadas en el día(Se despliegan las visitas del mismo dia)
 <br>
 <img src="https://github.com/user-attachments/assets/fc11295e-ad9c-4fdf-a764-0295651a23b7" 
@@ -177,6 +185,7 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 13: Menú de navegación*
+
 2. Buscar por bodega y producto
 <br>
 <img src="https://github.com/user-attachments/assets/a1578f15-cc2f-4018-bad0-a2f311ad25e2" 
@@ -185,6 +194,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 14: Selección de bodega y producto
+
 3. Ver stock disponible presionando buscar producto
 <br>
 <img src="https://github.com/user-attachments/assets/1506638f-7927-4058-985c-c11321406bb2" 
@@ -193,6 +203,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 15: Producto con stock registrado
+
 5. Ver mensaje sin Stock
 <br>
 <img src="https://github.com/user-attachments/assets/4a1907c8-e8f5-43c8-bd6c-0b1da7edebd5" 
@@ -201,6 +212,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 16: Producto Sin stock registrado
+
 6. Volver al menú principal al presionar volver
 
 ## 7. Proceso de Pedidos
@@ -211,6 +223,7 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 17: Menú de navegación*
+
 2. Seleccionar cliente y fecha de entrega y tipo de pago
 <br>
 <img src="https://github.com/user-attachments/assets/50e7b6d7-f841-4f16-8611-2dfff179dc25" 
@@ -219,6 +232,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 18: Selección de campos inicial*
+
 2. Agregar productos al carrito presionando el botón, selecciona producto
 <br>
 <img src="https://github.com/user-attachments/assets/ff35a610-3b66-4c42-bcee-e1de420ddd5f" 
@@ -227,6 +241,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 19: Selección de productos con cantidad*
+
 3. Especificar cantidades
 4. Revisar pedido
 <br>
@@ -236,6 +251,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 20: Revisión de pedido*
+
 6. Generar pedido presionando crear y confirmación
 <br>
 <img src="https://github.com/user-attachments/assets/9685b6cd-449f-4ca0-8419-287719ebfd0d" 
@@ -244,6 +260,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 21: Mensaje confirmación*
+
 **Validaciones**:
 - Si el producto tiene stock igual a 0 no se puede agregar a la orden.
 - Se recibe un mensaje de confirmación si el pedido fue creado exitosamente.
@@ -256,6 +273,7 @@
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
 <br>
 *Figura 22: Menú de navegación*
+
 2. Seleccionar cliente y fecha del video
 2. Grabar nuevo video o seleccionar existente
 3. Confirmación video precargado
@@ -266,6 +284,7 @@
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 <br>
 *Figura 23: Confirmación precarga video*
+
 4. Subir al servidor presionando Cargar
 <br>
 <img src="https://github.com/user-attachments/assets/e119427f-113c-4d60-a224-b4548b792142" 
