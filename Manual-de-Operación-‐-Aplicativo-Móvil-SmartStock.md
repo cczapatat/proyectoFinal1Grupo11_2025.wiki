@@ -1,15 +1,39 @@
-# Manual de Operación - Aplicativo Móvil [Nombre de la App]
+# Manual de Operación - Aplicativo Móvil SmartStock
 
 ## 1. Introducción
-Breve descripción del propósito de la aplicación y su alcance funcional.
+**SmartStock** es una solución móvil integral diseñada para potenciar la gestión comercial de equipos de ventas en terreno y permite a los clientes gestionar sus pedidos y consultar productos. La aplicación centraliza las siguientes operaciones clave:  
 
-**Audiencia**: Vendedores, supervisores y personal autorizado.
+### Funcionalidades Principales  
+
+#### 1. **Gestión de Clientes**  
+- 📝 Registro de nuevos clientes (datos completos: nombre, tipo, dirección, contacto).  
+- 📍 Registro de visitas.  
+
+#### 2. **Órdenes de Compra**  
+- 🛒 Creación rápida de pedidos vinculados a clientes.  
+- 📊 Selección de productos con visualización de precios (unitarios/promocionales).  
+- 💳 Configuración flexible de métodos de pago.  
+
+#### 3. **Registro Multimedia**  
+- 🎥 Carga de videos para recomendaciones personalizadas de las tiendas.  
+
+#### 4. **Gestión de Inventario**  
+- 📦 Consulta en tiempo real de stock por bodega.  
+- 🔢 Detalles de productos: códigos, descripciones, precios y disponibilidad.  
+
+
+#### 5. **Autogestión de Compras**  
+- 🛒 Creación rápida de pedidos por parte de un cliente.  
+- 📊 Selección de productos con visualización de precios (unitarios/promocionales).   
+
+**Audiencia**: Vendedores, Compradores, supervisores y personal autorizado.
+
 
 ## 2. Requisitos del Sistema
-- Dispositivos compatibles: Android X.X/iOS X.X
-- Versión mínima requerida: X.X
-- Conexión a Internet requerida: Sí/No
-- Permisos necesarios: Cámara, GPS, Almacenamiento
+- Dispositivos compatibles: Android 13.0
+- Versión mínima requerida api: 31
+- Conexión a Internet requerida: Sí
+- Permisos necesarios: Cámara, Almacenamiento
 
 ## 3. Acceso al Sistema
 ### 3.1 Login
