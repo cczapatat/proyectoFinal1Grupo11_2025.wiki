@@ -72,9 +72,9 @@
 ### 4.2 Crear Cliente
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Crear Cliente
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 3: Menú de navegación*
 
 2. Completar formulario obligatorio
@@ -117,9 +117,9 @@
 ### 5.1 Registrar Visita
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Registrar visita
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 6: Menú de navegación*
 
 1. Seleccionar cliente de la lista
@@ -163,9 +163,9 @@
 ### 5.2 Listar Visitas
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Listar visitas
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 11: Menú de navegación*
 
 2. Despliegue de las visitas realizadas en el día(Se despliegan las visitas del mismo dia)
@@ -181,9 +181,9 @@
 ### 6.1 Consultar Productos
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Consultar Productos
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 13: Menú de navegación*
 
 2. Buscar por bodega y producto
@@ -219,9 +219,9 @@
 ### 7.1 Crear Pedido
 **Flujo completo**:
 1. Seleccionar en el menú de navegación la opción Crear Pedido
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 17: Menú de navegación*
 
 2. Seleccionar cliente y fecha de entrega y tipo de pago
@@ -269,9 +269,9 @@
 ### 8.1 Cargar Video
 **Instrucciones**:
 1. Seleccionar en el menú de navegación la opción Cargar video
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 22: Menú de navegación*
 
 2. Seleccionar cliente y fecha del video
@@ -303,9 +303,9 @@
 ### 9.1 Cerrar Sesión
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Cerrar sesión
-<br>
+
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-<br>
+
 *Figura 25: Menú de navegación*
 
 2. Seleccionar "Cerrar sesión"
