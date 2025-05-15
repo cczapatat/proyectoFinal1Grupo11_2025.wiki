@@ -41,7 +41,10 @@
 
 2. Presionar botón "Iniciar sesión"
 3. Validación de credenciales
-
+<img src="https://github.com/user-attachments/assets/5e62f0d9-e8f9-46fe-9597-4e83540945fb" 
+     alt="Captura de pantalla" 
+     width="300" 
+     style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
 ![Screenshot_2025-05-14-21-59-27-444_com smartstock myapplication](https://github.com/user-attachments/assets/5e62f0d9-e8f9-46fe-9597-4e83540945fb)*Figura 1: Interfaz de autenticación*
 
 **Notas**:
