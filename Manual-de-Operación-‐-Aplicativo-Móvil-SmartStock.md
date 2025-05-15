@@ -41,13 +41,14 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
-
+<br>
 2. Presionar botón "Iniciar sesión"
 3. Validación de credenciales
 <img src="https://github.com/user-attachments/assets/5e62f0d9-e8f9-46fe-9597-4e83540945fb" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 1: Interfaz de autenticación*
 
 **Notas**:
@@ -62,12 +63,13 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 2: Lista de clientes*
 ### 4.2 Crear Cliente
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Crear Cliente
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
-
+<br>
 *Figura 3: Menú de navegación*
 2. Completar formulario obligatorio
 2.1 Diligenciar nombre del cliente
@@ -81,12 +83,14 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 4: Datos diligenciados*
 4. Mensaje de confirmación
 <img src="https://github.com/user-attachments/assets/e141b9c7-fa78-4e18-84a6-c9a31013e7d6" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 5: Mensaje confirmación*
 
 **Campos obligatorios**:
@@ -105,6 +109,7 @@
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Registrar visita
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 6: Menú de navegación*
 1. Seleccionar cliente de la lista
 2. Diligenciar descripción de la visita.
@@ -112,6 +117,7 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 7: Visita diligenciada*
 3. Presionar "Agregar productos"
 4. Ingresar productos mostrados en la visita
@@ -119,30 +125,35 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 8: Productos de la visita*
 6. Confirmar registro presionando Crear
 <img src="https://github.com/user-attachments/assets/54861432-0c83-4a8c-b4fd-287a5383c151" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 9: Visita diligenciada con productos*
 7. Mensaje confirmación
 <img src="https://github.com/user-attachments/assets/d3ab8265-6bf2-468e-8f69-becca82bf3e1" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 10: Mensaje confirmación*
 
 ### 5.2 Listar Visitas
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Listar visitas
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 11: Menú de navegación*
 2. Despliegue de las visitas realizadas en el día(Se despliegan las visitas del mismo dia)
 <img src="https://github.com/user-attachments/assets/fc11295e-ad9c-4fdf-a764-0295651a23b7" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 12: Visitas realizadas*
 
 ## 6. Módulo de Productos
@@ -150,24 +161,28 @@
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Consultar Productos
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 13: Menú de navegación*
 2. Buscar por bodega y producto
 <img src="https://github.com/user-attachments/assets/a1578f15-cc2f-4018-bad0-a2f311ad25e2" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 14: Selección de bodega y producto
 3. Ver stock disponible presionando buscar producto
 <img src="https://github.com/user-attachments/assets/1506638f-7927-4058-985c-c11321406bb2" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 15: Producto con stock registrado
 5. Ver mensaje sin Stock
 <img src="https://github.com/user-attachments/assets/4a1907c8-e8f5-43c8-bd6c-0b1da7edebd5" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 16: Producto Sin stock registrado
 6. Volver al menú principal al presionar volver
 
@@ -176,18 +191,21 @@
 **Flujo completo**:
 1. Seleccionar en el menú de navegación la opción Crear Pedido
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 17: Menú de navegación*
 2. Seleccionar cliente y fecha de entrega y tipo de pago
 <img src="https://github.com/user-attachments/assets/50e7b6d7-f841-4f16-8611-2dfff179dc25" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 18: Selección de campos inicial*
 2. Agregar productos al carrito presionando el botón, selecciona producto
 <img src="https://github.com/user-attachments/assets/ff35a610-3b66-4c42-bcee-e1de420ddd5f" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 19: Selección de productos con cantidad*
 3. Especificar cantidades
 4. Revisar pedido
@@ -195,12 +213,14 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 20: Revisión de pedido*
 6. Generar pedido presionando crear y confirmación
 <img src="https://github.com/user-attachments/assets/9685b6cd-449f-4ca0-8419-287719ebfd0d" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 21: Mensaje confirmación*
 **Validaciones**:
 - Si el producto tiene stock igual a 0 no se puede agregar a la orden.
@@ -211,6 +231,7 @@
 **Instrucciones**:
 1. Seleccionar en el menú de navegación la opción Cargar video
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 22: Menú de navegación*
 2. Seleccionar cliente y fecha del video
 2. Grabar nuevo video o seleccionar existente
@@ -219,12 +240,14 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 23: Confirmación precarga video*
 4. Subir al servidor presionando Cargar
 <img src="https://github.com/user-attachments/assets/e119427f-113c-4d60-a224-b4548b792142" 
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 24: Confirmación carga de video*
 
 **Especificaciones técnicas**:
@@ -237,6 +260,7 @@
 **Procedimiento**:
 1. Seleccionar en el menú de navegación la opción Cerrar sesión
 ![image](https://github.com/user-attachments/assets/ef9ff5dd-7474-4c75-b8ba-273b205b850c)
+<br>
 *Figura 25: Menú de navegación*
 
 2. Seleccionar "Cerrar sesión"
@@ -246,6 +270,7 @@
      alt="Captura de pantalla" 
      width="300" 
      style="display: block; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; padding: 5px;"/>
+<br>
 *Figura 26: Pantalla inicio de sesión*
 
 **Notas de seguridad**:
