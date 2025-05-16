@@ -322,7 +322,15 @@
 **Notas de seguridad**:
 - Sesión expira después de 10 minutos inactivo
 
-## 10. Solución de Problemas
+## 10. Idiomas
+La aplicación Smartstock soporta traducción automática si el dispositivo movil esta configurado en los siguientes idiomas-paises:
+- ![Español-Colombia](https://github.com/user-attachments/assets/22d447fd-7002-45c0-853f-771f258d72e7)
+-
+-
+-
+-
+
+## 11. Solución de Problemas
 **Problemas comunes**:
 - "Error de conexión": Verificar red móvil/WiFi
 - "Sesión expirada": Volver a autenticarse
