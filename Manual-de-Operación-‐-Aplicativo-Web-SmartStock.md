@@ -125,6 +125,36 @@ Una vez al dar click sobre el botón _Crear_, se visualiza un mensaje de éxito 
 
 ### 3.9. **Crear Pedido**
 
+Sobre el menú lateral se da click sobre **Crear Pedido**
+<img width="1725" alt="image" src="https://github.com/user-attachments/assets/4b6f2199-3596-4684-b2e9-f30d28b1509b" />
+
+La vista tiene dos variaciones según el rol del usuario que ingreso sesión la vista anterior es cuando se es admin, el cual puede seleccionar un vendedor, pero cuando se ingresa como vendedor desparece el desplegable de seleccionar vendedor.
+<img width="1725" alt="image" src="https://github.com/user-attachments/assets/64279a9f-19a4-4d8f-9a31-2bee1b712ce0" />
+
+Sobre la vista lo primero a completar es la selección del vendedor, si el usuario registrado es rol vendedor el vendedor seleccionado será el mismo usuario.
+<img width="1727" alt="image" src="https://github.com/user-attachments/assets/8c4db7d6-d42d-404b-af57-32123d949b75" />
+
+Luego de seleccionado el vendedor se debe proceder a seleccionar el cliente.
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/38621498-0786-49f3-a6e5-7211f40ac203" />
+
+Paso siguiente, es seleccionar una fecha de entrega.
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/5476b2a6-ebd7-4227-96a1-9d836cbdcb37" />
+
+El siguiente paso es añadir productos, para lo cual se debe dar click sobre el botón con el signo de más.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/cee0aba3-5efc-45f4-bb6f-e7c2649836be" />
+
+Lo cual desplegará un modal con productos, sus detalles principales y cantidades disponibles, sobre esta vista se puede navegar por las diferentes paginas que ofrece e ir seleccionando diferentes productos y ajustar las cantidades deseadas; y luego dar el botón _Agregar_
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/3b7b7890-e8ca-4963-b639-11e8d4cafa2e" />
+
+Con los productos agregados, siempre se puede volver al modal y agregar más o eliminar, también sobre la vista principal se pueden ajustar las cantidades o remover un producto.
+<img width="1727" alt="image" src="https://github.com/user-attachments/assets/3c948c20-10fc-431f-a172-474f3e44c262" />
+
+Como última selección, se debe elegir uno de los posibles métodos de pago, lo cual si toda la información fue completada el botón _Crear_ se activará.
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/2be7ea9a-c003-4a10-be9c-80dd3600ffa9" />
+
+Por último paso se debe dar click sobre el botón _Crear_, lo cual si la operación es correcta se visualiza un mensajes de éxito.
+<img width="314" alt="image" src="https://github.com/user-attachments/assets/f226f3ce-a64d-40f4-9ece-1e7476756c1f" />
+
 ### 3.10 **Clientes**
 
 #### 3.10.1 **Listar**
