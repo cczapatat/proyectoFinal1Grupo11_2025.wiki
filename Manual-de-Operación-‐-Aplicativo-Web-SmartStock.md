@@ -109,6 +109,18 @@ _Luego de desplegado el menú podrá navegar por todo el aplicativo_. Para cerra
 
 ### 3.7. **Bodegas**
 
+Sobre el menú lateral se da click sobre **Bodegas**
+<img width="1727" alt="image" src="https://github.com/user-attachments/assets/195e4c2a-2eb1-4343-800c-25cfb51d6158" />
+
+Sobre la vista se deben diligenciar las información de cada campo, si algún campo es incorrecto o faltante el botón de _Crear_ no se activa.
+<img width="1724" alt="image" src="https://github.com/user-attachments/assets/1201fdbf-6b68-4a30-81eb-f1c8f3db3628" />
+
+Una vez diligenciada la información el botón se activará.
+<img width="1725" alt="image" src="https://github.com/user-attachments/assets/b27c055f-434b-4e1b-889d-2f35e2c00dff" />
+
+Una vez al dar click sobre el botón _Crear_, se visualiza un mensaje de éxito el cual indica que la bodega se creo correctamente.
+<img width="325" alt="image" src="https://github.com/user-attachments/assets/64b01da2-6999-4057-8598-c22b87f26b71" />
+
 ### 3.8. **Asignar Productos**
 
 ### 3.9. **Crear Pedido**
