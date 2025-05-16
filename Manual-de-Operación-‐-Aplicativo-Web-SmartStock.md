@@ -143,6 +143,50 @@ Una vez al dar click sobre el botón _Crear_, se visualiza un mensaje de éxito 
 
 ### 3.8. **Asignar Productos**
 
+Sobre el menú lateral se da click sobre **Asignar Productos**
+
+<img width="264" alt="Screenshot 2025-05-16 at 4 24 15 PM" src="https://github.com/user-attachments/assets/4b52931d-2f85-4410-8a8f-a83b34b13185" />
+
+#### Asignar un producto a una bodega
+
+Al cargarse la pagina tendrá una vista en pantalla donde aparecerán las bodegas disponibles en lado izquierdo, y los productos listos para ser asignados al lado derecho.
+
+![image](https://github.com/user-attachments/assets/9520313e-f9d4-4448-84ce-ee8de3847f92)
+
+Para comenzar seleccione una bodega de la lista izquierda, haciendo click en la caja de selección al lado de cada bodega
+
+![image](https://github.com/user-attachments/assets/d33f968b-596b-4c1c-8e6f-29ea42a675c2)
+
+Luego seleccione de la lista derecha el producto que desea asignar a la bodega, haciendo doble click en el cuadro de selección, a continuación ingrese una cantidad con la que desea asignar de ese producto. En este caso estará asignado unidades al inventario.
+
+![image](https://github.com/user-attachments/assets/32ab3664-a362-4a07-b2bd-8e8a75c3ef2d)
+
+Nota: Asegurese de hacer doble click en cuadro de seleccion, hasta que el cuadro de texto de cantidad se habilite para entrar la cantidad de productos asignar.
+
+Cuando haya terminado de asignar los diferentes productos a la bodega, haga click en guardar. En el botón que se encuentra en parte inferior central de pantalla. El proceso mostrará un mensaje dandole a saber si el proceso fue exitoso.
+
+![image](https://github.com/user-attachments/assets/ca2ce9c5-0282-4963-bdeb-eb30f9bd110d)
+
+#### Modificar una selección existente 
+
+Al cargarse la pagina tendrá una vista en pantalla donde aparecerán las bodegas disponibles en lado izquierdo, y los productos listos para ser asignados al lado derecho.
+
+![image](https://github.com/user-attachments/assets/9520313e-f9d4-4448-84ce-ee8de3847f92)
+
+Para comenzar seleccione una bodega de la lista izquierda, haciendo click en la caja de selección al lado de cada bodega
+
+![image](https://github.com/user-attachments/assets/d33f968b-596b-4c1c-8e6f-29ea42a675c2)
+
+Al seleccionar una bodega, en la lista derecha se mostraran los productos con sus asignaciones ya existentes
+
+![image](https://github.com/user-attachments/assets/f77faf35-fb0e-439e-b976-93da2297fdef)
+
+En una de las cantidades ya existentes, actualize el valor que desee y haga luego click en guardar. El proceso mostrará un mensaje dandole a saber si el proceso fue exitoso.
+
+![image](https://github.com/user-attachments/assets/ca2ce9c5-0282-4963-bdeb-eb30f9bd110d)
+
+Nota: La selección se debe realizar bodega por bodega. Por lo que al momento de terminar de asignar la cantidad de productos a una bodega en especifica, asegúrese de hacer click en guardar, antes de continuar con la siguiente.
+
 ### 3.9. **Crear Pedido**
 
 Sobre el menú lateral se da click sobre **Crear Pedido**
