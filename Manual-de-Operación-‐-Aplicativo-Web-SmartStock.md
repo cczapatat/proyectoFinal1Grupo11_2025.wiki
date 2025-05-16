@@ -127,6 +127,35 @@ Si el cliente estaba asociado a otro vendedor, dicha asociación sera reemplazad
 
 ### 3.6. **Vendedores**
 
+#### 3.6.1 **Registrar vendedor**
+
+Sobre el menú lateral se da click sobre **Vendedores**
+
+![image](https://github.com/user-attachments/assets/ed181fd0-dcd1-4efe-a9b7-e4d80c2273e4)
+
+Para empezar diligencie debidamente los campos de datos básicos del vendedor. 
+
+* Nombre
+* Telefono
+* Correo electrónico 
+* Contraseña
+* Confirmar Contraseña
+* Zona
+
+![image](https://github.com/user-attachments/assets/89e83786-5827-4ed0-a1c9-505c52be987d)
+
+Ingrese el valor de cuota esperada, con su respectiva moneda. Así mismo su meta trimestral. Para terminar ingrese las recomendaciones para desempeño.
+
+![image](https://github.com/user-attachments/assets/67d75200-81c6-4956-bf78-ce109eca373a)
+
+Haga click en crear para finalizar. En caso de que los valores sean correctos se mostrara un mensaje de confirmación, en caso contrario se mostrara un mensaje indicándole que debe corregir el campo indicado.
+
+![image](https://github.com/user-attachments/assets/2d565105-1522-4782-bed7-d4f551c99084)
+
+Al terminar el proceso correctamente se muestra el mensaje de confirmación 
+
+ 
+
 ### 3.7. **Bodegas**
 
 Sobre el menú lateral se da click sobre **Bodegas**
