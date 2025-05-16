@@ -330,7 +330,14 @@ La aplicación Smartstock soporta traducción automática si el dispositivo movi
 - ![image](https://github.com/user-attachments/assets/8307a4f1-cc83-4579-8313-ec53bcb4eb6c) Frances-Francia
 - ![image](https://github.com/user-attachments/assets/956b95ff-5233-47b8-9a6f-a1f759c21425) Portugues-Brasil
 
-## 11. Solución de Problemas
+## Accesibilidad
+La aplicación smartstock es compatible con aplicaciones de accesibilidad como la suite de Accesibilidad de android.
+Para configurar el lector de pantalla en Android, puedes seguir estos pasos:
+1. Abre la app de Configuración del dispositivo y presiona Google Tu nombre Administrar tu Cuenta de Google. En la parte superior, presiona Información personal. En "Preferencias generales para la Web", presiona Accesibilidad. Activa o desactiva la opción Lector de pantalla.
+2. Descarga la aplicación gratuita modo lectura desde Google Play Store. Accede a Ajustes > Accesibilidad. Busca y selecciona "Modo lectura". Activa el acceso directo. En la ventana emergente, permite que el servicio tenga control completo de tu dispositivo.
+3. Con Reading mode, puedes personalizar tu experiencia de lectura de pantallas en Android. Cambia el contraste, el color y el tamaño de la fuente del texto sin modificar el contenido. También puedes usar la función de lectura en voz alta para escuchar el contenido.
+
+## 12. Solución de Problemas
 **Problemas comunes**:
 - "Error de conexión": Verificar red móvil/WiFi
 - "Sesión expirada": Volver a autenticarse
