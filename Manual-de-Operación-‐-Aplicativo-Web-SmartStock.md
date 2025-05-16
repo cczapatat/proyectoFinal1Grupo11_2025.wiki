@@ -91,6 +91,26 @@ _Luego de desplegado el menú podrá navegar por todo el aplicativo_. Para cerra
 
 ### 3.3 **Asignar Clientes**
 
+Sobre el menú lateral, un click sobre _Asignar_
+<img width="253" alt="image" src="https://github.com/user-attachments/assets/bf092527-edca-4dcc-ba78-214c7a385dd6" />
+
+Posterior se visualiza una vista con el listado de Vendedores a la izquierda, los cuales están paginados y se puede navegar por las diferentes páginas y un listado de clientes a la derecha, los cuales están paginados y se puede navegar por las diferentes páginas.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/c830b532-3025-45e6-a393-c8fdbb27fe7e" />
+
+Paso siguiente, sobre la lista de Vendedores se debe hacer click sobre un checkbox de la columna más a la izquierda de la lista de los vendedores, la cual pasa a tener un color naranja, indicando que vendedor esta seleccionado.
+
+Al mismo tiempo al lado derecho se va sombreando automáticamente el checkbox de los clientes asociados al vendedor seleccionado, si el cliente no esta asociado se mostrara en blanco el checkbox
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/12e2f0c0-141b-4200-9967-19b7a1012775" />
+
+Ahora se puede seleccionar otro cliente del listado de la derecha y para asociarlo se da clic en el botón guardar
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/f9c71ff2-34f5-4e11-aba6-96292f5fcf85" />
+
+Si la operación es exitosa, se vera el mensaje que lo indica:
+<img width="325" alt="image" src="https://github.com/user-attachments/assets/ddcee975-2bf1-47b4-ab4a-e0dabd72e505" />
+
+Si el cliente estaba asociado a otro vendedor, dicha asociación sera reemplazada por la nueva selección siempre que se guarde. Con lo cual un cliente solo puede esta asociado a un vendedor, en este caso este vendedor no tiene asociados clientes.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/d158743c-9c7a-4b5d-9da2-6870f4955c16" />
+
 ### 3.4. **Productos**
 
 #### 3.4.1. **Crear**
