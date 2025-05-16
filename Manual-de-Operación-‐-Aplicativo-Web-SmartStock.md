@@ -159,6 +159,22 @@ Por último paso se debe dar click sobre el botón _Crear_, lo cual si la operac
 
 #### 3.10.1 **Listar**
 
+Sobre el menú lateral, un primer click sobre _Clientes_, y un segundo sobre _Listar_
+<img width="253" alt="image" src="https://github.com/user-attachments/assets/3b8b4752-49ef-4578-9315-2ad0a389d129" />
+
+Posterior se visualiza una vista con el listado de Vendedores a la izquierda, los cuales están paginados y se puede navegar por las diferentes páginas.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/e80b8058-6483-41c2-a4ed-42ad725c04d2" />
+
+Paso siguiente, sobre la lista de Vendedores se debe hacer click sobre un checkbox de la columna más a la izquierda de la lista de los vendedores, la cual pasa a tener un color naranja, indicando que vendedor esta seleccionado.
+
+Al mismo tiempo al lado derecho se cargan los clientes asociados al vendedor seleccionado, estos de igual forma están paginados y se puede navegar por las diferentes páginas.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/2a9b95d7-d5d4-4e8b-aa7c-c22ec171addb" />
+
+Ahora se puede seleccionar otro vendedor, y de igual forma se cargaran los clientes en la lado derecho.
+
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/72aeae02-4a97-451a-b08e-f88096c72790" />
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/ca22d503-bd25-4d88-8c32-356269e446c9" />
+
 #### 3.10.2 **Consultar**
 
 Sobre el menú lateral, un primer click sobre _Clientes_, y un segundo sobre _Consultar_
