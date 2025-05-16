@@ -324,11 +324,11 @@
 
 ## 10. Idiomas
 La aplicación Smartstock soporta traducción automática si el dispositivo movil esta configurado en los siguientes idiomas-paises:
-- ![Español-Colombia](https://github.com/user-attachments/assets/22d447fd-7002-45c0-853f-771f258d72e7)
--
--
--
--
+- ![Español-Colombia](https://github.com/user-attachments/assets/22d447fd-7002-45c0-853f-771f258d72e7) Español-Colombia
+- ![Ingles-Estados Unidos](https://github.com/user-attachments/assets/52f0d627-ac82-45e9-b476-6fa202f68268) Ingles-Estados Unidos
+- ![image](https://github.com/user-attachments/assets/811d14c5-2882-4a83-ab46-19033164fb4c) Español-España
+- ![image](https://github.com/user-attachments/assets/8307a4f1-cc83-4579-8313-ec53bcb4eb6c) Frances-Francia
+- ![image](https://github.com/user-attachments/assets/956b95ff-5233-47b8-9a6f-a1f759c21425) Portugues-Brasil
 
 ## 11. Solución de Problemas
 **Problemas comunes**:
