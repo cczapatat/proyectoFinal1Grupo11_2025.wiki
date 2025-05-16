@@ -161,6 +161,25 @@ Por último paso se debe dar click sobre el botón _Crear_, lo cual si la operac
 
 #### 3.10.2 **Consultar**
 
+Sobre el menú lateral, un primer click sobre _Clientes_, y un segundo sobre _Consultar_
+<img width="253" alt="image" src="https://github.com/user-attachments/assets/0cf9bc10-e7ea-42b0-b341-4d4cd3629735" />
+
+Posterior se visualiza una vista con el listado de Fabricantes a la izquierda, los cuales están paginados y se puede navegar por las diferentes páginas.
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/e4e90736-a744-4557-96f5-ab9060748e7d" />
+
+Paso siguiente, sobre la lista de Fabricantes se debe hacer click sobre un checkbox de la columna más a la izquierda de la lista de los fabricantes, la cual pasa a tener un color naranja, indicando que fabricante esta seleccionado.
+
+Al mismo tiempo al lado derecho se cargar los productos asociados al fabricante seleccionado, estos de igual forma están paginados y se puede navegar por las diferentes páginas.
+
+<img width="1726" alt="image" src="https://github.com/user-attachments/assets/97d152b3-cfff-47e4-a0c4-cbdc6097946d" />
+<img width="1725" alt="image" src="https://github.com/user-attachments/assets/93285fcf-72be-4d87-9a64-f0d87ccf8508" />
+
+Ahora se puede seleccionar otro fabricante, y de igual forma se cargaran los productos en la lado derecho.
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/a2257eee-dab8-4175-81cf-c55440b44e21" />
+
+O bien se puede volver a dar click sobre el mismo checkbox lo cual desaparece los productos.
+<img width="1727" alt="image" src="https://github.com/user-attachments/assets/af95f60e-86a5-4190-a464-7729383dbae9" />
+
 #### 3.11 **Crear Alarma**
 
 ### 3.12. **Configuraciones**
