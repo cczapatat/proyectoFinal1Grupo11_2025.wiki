@@ -144,7 +144,8 @@ También se garantiza la ejecución de pruebas E2E con Expresso.
 ![SearchProductStock](https://github.com/user-attachments/assets/73b8ca56-9f43-4a14-8f1d-c5b57067597d)
 
 #### Notificación y Alertas por Stock
-// TODO
+![image](https://github.com/user-attachments/assets/230b15f1-6b11-4a07-8a12-3d0323bafc58)
+
 
 ## **Peer review**
 
