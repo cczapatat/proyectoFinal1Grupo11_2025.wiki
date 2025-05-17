@@ -21,6 +21,17 @@
 * [Sprint 2](https://github.com/users/cczapatat/projects/3/views/11)
 * [Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
 
+## Documentación del producto final.
+
+* **[Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Documentaci%C3%B3n-T%C3%A9cnica-SmartStock)**
+
+### Documentación técnica del producto.
+
+### Instructivo de usuario para el uso del producto
+
+* **Aplicación Móvil**. **[Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Manual-de-Operaci%C3%B3n-%E2%80%90-Aplicativo-M%C3%B3vil-SmartStock)**
+* **Aplicación Web. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Manual-de-Operaci%C3%B3n-%E2%80%90-Aplicativo-Web-SmartStock)**
+
 ### Proyecto Integrador 2
 ---
 # [Sprint 3 - Cierre](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre)
