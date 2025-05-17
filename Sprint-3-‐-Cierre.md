@@ -185,10 +185,10 @@ Para cada unos de los componentes backend se está contemplando una cobertura en
 <img width="1461" alt="image" src="https://github.com/user-attachments/assets/ce8490b5-0029-4c7c-a3fa-79e48c00837f" />
 
 
-- **Retrospectiva** <br>
+- **Retrospectiva** <br> [Enlace](https://miro.com/app/board/uXjVIHUpfvc=/?share_link_id=41593262623)
 Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del Sprint en donde salieron varios acuerdos y oportunidades de mejora a ser tenidas en cuenta para mejorar el flujo de trabajo y colaboración:
 
-// TODO
+![DAKI - Retro Sprint 3-2](https://github.com/user-attachments/assets/a5f5b4fd-7e9d-4655-b50f-7bfb86d96d9c)
 
 ---
 
