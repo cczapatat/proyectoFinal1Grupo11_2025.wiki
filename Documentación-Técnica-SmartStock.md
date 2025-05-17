@@ -29,10 +29,6 @@
 
 [Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
-[Escenarios de calidad](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Escenarios-de-calidad)
-
-[Historias de Arquitectura](https://github.com/users/cczapatat/projects/3/views/8)
-
 ## Vision de arquitectura
 ### Modelo de contexto
 ![DiagramaContextoEntrega2](https://github.com/user-attachments/assets/7b5fd147-6f25-4e7a-9678-a105a6fa9689)
