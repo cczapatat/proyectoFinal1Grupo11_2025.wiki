@@ -115,15 +115,144 @@ Si el cliente estaba asociado a otro vendedor, dicha asociación sera reemplazad
 
 #### 3.4.1. **Crear**
 
+Estando dentro del sistema, en el menu lateral debemos seleccionar la opcion *Productos* -> *Crear*: <br><br>
+![Captura de pantalla 2025-05-16 a la(s) 7 45 48 p  m](https://github.com/user-attachments/assets/b9c81276-cf85-4d9c-ae7d-7ac8b6a6774d)
+<br><br>
+
+Esto desplegará un formulario como el que se observa en la siguiente Imagen. Para llenar de manera satisfactoria un producto tenga en cuenta las siguientes consideraciones: 
+
+- El nombre es un campo texto que tiene una longitud entre 1 y 255 caracteres.
+- La descripción es un campo de texto que tiene una longitud entre 1 y 255 caracteres.
+- Precio Unitario: Campo numero que solo acepta numeros positivos.
+- Si el producto tiene precio con promoción, deberá selecciónar el checkbox y en el campo precio con descuento ingresar un valor numerico que representa el descuento a realizar del producto. 
+- El producto puede tener fecha de vecimiento. Si desea crear el producto con fecha de vencimiento esta debe ser una fecha futura. 
+- El campo foto url solo permite url validas como valor. 
+<br><br>
+![Captura de pantalla 2025-05-16 a la(s) 7 55 51 p  m](https://github.com/user-attachments/assets/cc615586-9ee6-4dc9-ae06-44b6959bd0e8)
+<br><br>
+En caso de que un campo no sea diligenciado correctamente, aparecerá un mensaje de error y el boton crear no estará habilitado: 
+<br><br>
+![Captura de pantalla 2025-05-16 a la(s) 7 59 18 p  m](https://github.com/user-attachments/assets/7a7d7aa4-3f14-41fa-b567-680ba1bbfb46)
+<br><br>
+
+Si el formulario ha sido diligenciado correctamente el boton "crear" se habilitará como se observa en la siguiente imagen: 
+<br><br>
+![Captura de pantalla 2025-05-16 a la(s) 7 57 11 p  m](https://github.com/user-attachments/assets/82e1264e-e9a8-4168-aa83-956361f5d7e2)
+<br><br>
+
+Cuando se oprima el boton crear y si la creación del producto fue exitosa, podrá observar una notificacion que confirma tal accion en la parte inferior derecha de la pantalla, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1247" alt="Captura de pantalla 2025-05-16 a la(s) 8 02 46 p  m" src="https://github.com/user-attachments/assets/cf311570-a147-434e-bfa2-c2a0b9c45789" />
+<br><br>
+
+
 #### 3.4.2. **Modificar**
+Estando dentro del sistema, en el menu lateral debemos seleccionar la opcion *Productos* -> *Editar*:
+<br><br>
+<img width="238" alt="Captura de pantalla 2025-05-16 a la(s) 8 07 59 p  m" src="https://github.com/user-attachments/assets/98c2d586-4f9a-46f2-957e-1ded33801f5c" />
+<br><br>
+Esto desplegara una lista con todos los productos como se observa en la siguiente imagen.
+<br><br>
+<img width="969" alt="Captura de pantalla 2025-05-16 a la(s) 8 11 06 p  m" src="https://github.com/user-attachments/assets/f096a21f-dd56-43db-b638-8f8230dee4bd" />
+<br><br>
+Al oprimir el boton "editar" con el que cuenta cada item de la lista de productos, observamos el formulario de edicion, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="814" alt="Captura de pantalla 2025-05-16 a la(s) 8 12 18 p  m" src="https://github.com/user-attachments/assets/e3c5c56a-a5c4-4baa-ba92-4b813495ea2f" />
+<br><br>
+Al igual que crear producto, para llenar de manera satisfactoria un producto tenga en cuenta las siguientes consideraciones: 
+
+- El nombre es un campo texto que tiene una longitud entre 1 y 255 caracteres.
+- La descripción es un campo de texto que tiene una longitud entre 1 y 255 caracteres.
+- Precio Unitario: Campo numero que solo acepta numeros positivos.
+- Si el producto tiene precio con promoción, deberá selecciónar el checkbox y en el campo precio con descuento ingresar un valor numerico que representa el descuento a realizar del producto. 
+- El producto puede tener fecha de vecimiento. Si desea crear el producto con fecha de vencimiento esta debe ser una fecha futura. 
+- El campo foto url solo permite url validas como valor. 
+<br><br>
+<img width="814" alt="Captura de pantalla 2025-05-16 a la(s) 8 12 18 p  m" src="https://github.com/user-attachments/assets/2c7bc873-6395-4f1b-bba1-d318e8d1c38f" />
+<br><br>
+En caso de que un campo no sea diligenciado correctamente, aparecerá un mensaje de error y el boton crear no estará habilitado: 
+<br><br>
+<img width="819" alt="Captura de pantalla 2025-05-16 a la(s) 8 14 53 p  m" src="https://github.com/user-attachments/assets/ee59124f-1482-44e0-be1d-233ea21db9e8" />
+<br><br>
+Si el formulario ha sido diligenciado correctamente el boton "editar" se habilitará como se observa en la siguiente imagen:
+<br><br>
+<img width="818" alt="Captura de pantalla 2025-05-16 a la(s) 8 14 43 p  m" src="https://github.com/user-attachments/assets/1c2f016e-6430-42a4-8652-2e2e48880ba2" />
+<br><br>
+Cuando se oprima el boton editar y si la edicion del producto fue exitosa, podrá observar una notificacion que confirma tal accion en la parte inferior derecha de la pantalla, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1117" alt="Captura de pantalla 2025-05-16 a la(s) 8 20 58 p  m" src="https://github.com/user-attachments/assets/433ab0b5-5145-41e2-944b-c60eccf21e13" />
 
 ### 3.5. **Masivos**
 
 #### 3.5.1. **Crear Fabricantes**
+Estando dentro del sistema para crear de manera masiva Fabricantes, En el menu lateral, seleccionar la opcion "Masivos" -> "Crear Fabricantes":
+<br><br>
+<img width="240" alt="Captura de pantalla 2025-05-16 a la(s) 8 23 09 p  m" src="https://github.com/user-attachments/assets/a9dfd705-20aa-49bf-8098-261297a79ad7" />
+<br><br>
+Esto redirige a una pantalla como la siguiente. Tenga en cuenta las limitaciones y restricciones para que la carga masiva sea exitosa:
+- Para la carga masiva solo se permite archivos con formato csv
+- El tamaño maximo del documento es de 300MB
+<br><br>
+<img width="1004" alt="Captura de pantalla 2025-05-16 a la(s) 8 25 30 p  m" src="https://github.com/user-attachments/assets/418ce818-c7cf-49de-9e06-aa061cb0f524" />
+<br><br>
+Cuando se oprime el icono "upload" se abrirá una venta mediante para seleccionar desde el dispositivo el archivo que se desea cargar, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1434" alt="Captura de pantalla 2025-05-16 a la(s) 8 30 58 p  m" src="https://github.com/user-attachments/assets/e9b06000-19cb-49a4-a7d8-bde6c6261c89" />
+<br><br>
+Si el archivo cumple con las restricciones mencionadas anteriormente, aparecerá el boton "procesar" el cual cuando sea oprimido, si la carga es exitosa aparecerá un mensaje confirmando tal accion: 
+<br><br>
+<img width="1024" alt="Captura de pantalla 2025-05-16 a la(s) 8 34 37 p  m" src="https://github.com/user-attachments/assets/1dfaa2cb-37a9-4e43-a1df-a6be56179a91" />
+<br><br>
+<img width="1359" alt="Captura de pantalla 2025-05-16 a la(s) 8 38 51 p  m" src="https://github.com/user-attachments/assets/36413a8c-c8e9-4ebb-b24b-0bd7f7b5f5ae" />
+<br><br>
+NOTA: La carga masiva no garantiza que se realice de manera correcta la creacion masiva de los fabricantes. Esto va a depender exclusivamente del contenido persistido en el documento.
 
 #### 3.5.2 **Crear Productos**
+Estando dentro del sistema para crear de manera masiva Fabricantes, En el menu lateral, seleccionar la opcion "Masivos" -> "Crear Productos":
+<br><br>
+<img width="235" alt="Captura de pantalla 2025-05-16 a la(s) 8 45 56 p  m" src="https://github.com/user-attachments/assets/40cdfc57-7f47-457f-ab98-d50b375a8791" />
+
+<br><br>
+Esto redirige a una pantalla como la siguiente. Tenga en cuenta las limitaciones y restricciones para que la carga masiva sea exitosa:
+- Para la carga masiva solo se permite archivos con formato csv
+- El tamaño maximo del documento es de 300MB
+<br><br>
+<img width="1007" alt="Captura de pantalla 2025-05-16 a la(s) 8 48 49 p  m" src="https://github.com/user-attachments/assets/c566a06b-5086-4261-9739-df56a2eb51f1" />
+<br><br>
+Cuando se oprime el icono "upload" se abrirá una venta mediante para seleccionar desde el dispositivo el archivo que se desea cargar, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1575" alt="Captura de pantalla 2025-05-16 a la(s) 8 47 37 p  m" src="https://github.com/user-attachments/assets/627c5754-97d2-4061-a3da-3ebff6dc2d13" />
+<br><br>
+Si el archivo cumple con las restricciones mencionadas anteriormente, aparecerá el boton "procesar" el cual cuando sea oprimido, si la carga es exitosa aparecerá un mensaje confirmando tal accion: 
+<br><br>
+<img width="1028" alt="Captura de pantalla 2025-05-16 a la(s) 8 47 44 p  m" src="https://github.com/user-attachments/assets/699ca727-4da8-4360-96e4-2c67ceaba958" />
+<br><br>
+<img width="1728" alt="Captura de pantalla 2025-05-16 a la(s) 8 47 53 p  m" src="https://github.com/user-attachments/assets/1a8d213c-f3f6-451a-a34b-7cc93b813e7c" />
+<br><br>
+NOTA: La carga masiva no garantiza que se realice de manera correcta la creacion masiva de los productos. Esto va a depender exclusivamente del contenido persistido en el documento.
 
 #### 3.5.3 **Modificar Productos**
+Estando dentro del sistema para crear de manera masiva Fabricantes, En el menu lateral, seleccionar la opcion "Masivos" -> "Modificar Productos":
+<br><br>
+<img width="237" alt="Captura de pantalla 2025-05-16 a la(s) 8 46 16 p  m" src="https://github.com/user-attachments/assets/c8126314-cacf-4c30-989a-d17ddd5b05ba" />
+<br><br>
+Esto redirige a una pantalla como la siguiente. Tenga en cuenta las limitaciones y restricciones para que la edicion masiva sea exitosa:
+- Para la edicion masiva solo se permite archivos con formato csv
+- El tamaño maximo del documento es de 300MB
+<br><br>
+<img width="1008" alt="Captura de pantalla 2025-05-16 a la(s) 8 53 02 p  m" src="https://github.com/user-attachments/assets/ef73ba5b-2d93-482f-bb23-301792b239d4" />
+<br><br>
+Cuando se oprime el icono "upload" se abrirá una venta mediante para seleccionar desde el dispositivo el archivo que se desea cargar, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1569" alt="Captura de pantalla 2025-05-16 a la(s) 8 53 24 p  m" src="https://github.com/user-attachments/assets/1acdf2fa-6b86-4cac-becf-6573eb122456" />
+<br><br>
+Si el archivo cumple con las restricciones mencionadas anteriormente, aparecerá el boton "procesar" el cual cuando sea oprimido, si la carga es exitosa aparecerá un mensaje confirmando tal accion: 
+<br><br>
+<img width="1004" alt="Captura de pantalla 2025-05-16 a la(s) 8 53 33 p  m" src="https://github.com/user-attachments/assets/fbbce94c-fabc-4e30-8bc9-cbc051e1dc97" />
+<br><br>
+<img width="1376" alt="Captura de pantalla 2025-05-16 a la(s) 8 53 41 p  m" src="https://github.com/user-attachments/assets/455d666f-85c2-4790-be28-55c00abf8b38" />
+<br><br>
+NOTA: La carga masiva no garantiza que se realice de manera correcta la edicion masiva de los productos. Esto va a depender exclusivamente del contenido persistido en el documento.
 
 ### 3.6. **Vendedores**
 
@@ -290,6 +419,35 @@ O bien se puede volver a dar click sobre el mismo checkbox lo cual desaparece lo
 <img width="1727" alt="image" src="https://github.com/user-attachments/assets/af95f60e-86a5-4190-a464-7729383dbae9" />
 
 #### 3.11 **Crear Alarma**
+Dentro del sistema, en el menu lateral seleccion "Crear Alarma":
+<br><br>
+<img width="241" alt="Captura de pantalla 2025-05-16 a la(s) 8 58 03 p  m" src="https://github.com/user-attachments/assets/4f52c4d5-1045-4036-bed8-f0c4f8b268fa" />
+<br><br>
+Esto abrirá un formulario como el de la siguiente imagen. Para crear de manera satisfactoria una alarma  tenga en cuenta las siguientes consideraciones: 
+
+- Se debe seleccionar un fabricante.
+- Se debe seleccionar un producto del fabricante seleccionado
+- La alarma debe tener configurado al menos un valor minimo o valor maximo que funcionarán como umbrales para disparar la alarma.
+- El valor minimo y valor maximo deben ser numeros enteros positivos
+<br><br>
+<img width="802" alt="Captura de pantalla 2025-05-16 a la(s) 8 59 47 p  m" src="https://github.com/user-attachments/assets/1c0b0783-8715-444c-b7bb-bb359f84e74b" />
+<br><br>
+
+En caso de que un campo no sea diligenciado correctamente, aparecerá un mensaje de error y el boton crear no estará habilitado: 
+<br><br>
+![Captura de pantalla 2025-05-16 a la(s) 9 04 24 p  m](https://github.com/user-attachments/assets/797dfcf3-fa3b-42b6-99e5-e08792b39555)
+<br><br>
+
+Si el formulario ha sido diligenciado correctamente el boton "crear" se habilitará como se observa en la siguiente imagen: 
+<br><br>
+![Captura de pantalla 2025-05-16 a la(s) 9 05 03 p  m](https://github.com/user-attachments/assets/0fed14fc-1610-4449-8bab-1883434ee85a)
+<br><br>
+
+Cuando se oprima el boton crear y si la creación de la alarma fue exitosa, podrá observar una notificacion que confirma tal accion en la parte inferior derecha de la pantalla, tal y como se observa en la siguiente imagen: 
+<br><br>
+<img width="1267" alt="Captura de pantalla 2025-05-16 a la(s) 9 06 24 p  m" src="https://github.com/user-attachments/assets/d86e8b7f-da6c-4349-95eb-4688b8716eca" />
+<br><br>
+
 
 ### 3.12. **Configuraciones**
 
