@@ -141,9 +141,6 @@ También se garantiza la ejecución de pruebas E2E con Expresso.
 #### Consulta de rutas de visita por fecha
 ![image](https://github.com/user-attachments/assets/68c6f21a-b650-4f94-9ac8-fdd3cb8cc8ae)
 
-#### Consulta de disponibilidad de producto
-![SearchProductStock](https://github.com/user-attachments/assets/73b8ca56-9f43-4a14-8f1d-c5b57067597d)
-
 
 ## **Peer review**
 
