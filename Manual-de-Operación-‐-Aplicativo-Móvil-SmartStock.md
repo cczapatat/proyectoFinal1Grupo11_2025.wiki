@@ -344,7 +344,7 @@ El usuario recibirá notificaciones en tiempo real cuando el sistema de monitore
 Para ver las notificaciones 
 activas en sistema siga las siguientes pasos:
 
-![](https://files.slack.com/files-pri/T016SMWPSQ5-F08S75JJEKZ/image.png)
+
 
 1. Seleccionar en el menú de navegación la opción Notificaciones
 <img width="418" alt="Screenshot 2025-05-16 at 8 57 09 PM" src="https://github.com/user-attachments/assets/55353f39-6184-45b5-98fe-ba3d045bcab7" />
