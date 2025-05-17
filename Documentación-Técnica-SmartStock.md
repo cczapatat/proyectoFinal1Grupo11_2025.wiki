@@ -44,8 +44,6 @@
 
 ## 3. Modelos de arquitectura, Patrones Detallados
 
-### [Diseño detallado de Arquitectura - PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EeEKO3ndzuVOjT7yJAsM9wIBXkUN0B87Q1wZfQ4GpvDG3Q?e=ouR94R)
-
 ### Diagramas del Diseño Detallado de Arquitectura
 #### Modelo De Componentes Detallado 
 ![Modelo De Componentes Detallado](https://github.com/user-attachments/assets/e2dd128d-7558-47e7-93fd-2d29c5885f31)
