@@ -1,0 +1,188 @@
+# Sprint 3 - Cierre
+
+---
+
+## Configuración del Ambiente de DevOps
+
+- **Parametrización de integración continua / despliegue continuo:<br>**
+
+Se establecen tres flujos de trabajo, el primero enfoca en la validación de pruebas unitarias y cobertura de código por cada componente; el segundo se enfoca en integrar el código de una rama _feature_ o _fix_ que cuenta con una **pull request** abierto sobre la rama principal (**main**) posterior a una revisión y aprobación de un compañero diferente a quien creo el **pull request**. El tercero se enfoca en garantizar el despliegue de la aplicación en ambiente productivo.
+<br><br>
+
+- - [push_feature_fix_branch](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/push_feature_fix_branch.yml)
+1. Este workflow se dispara cuando se realiza un push en las ramas cuyo nombre tienen son de la forma `feature/HU**` `o fix/HU**`. De esta forma garantizamos que el proceso ejecutado de CI relacionados a validación de testing y coverage sean ejecutados solo en ramas feature o fix. 
+
+2. Dentro de este workflow se han establecido condiciones para determinar si debemos proceder con la validación según el mensaje de confirmación o eventos específicos tales como _workflow_call_, _workflow_dispatch_ o _pull_request_review_. 
+
+3. También dentro del workflow hay una parametrización del servicio PostgreSQL con variables de entorno y un health check para asegurar que la base de datos está lista antes de ser ejecutados los test 
+
+4. Finalmente, dentro del workflow se hace validación de coverage en testing haciendo uso del archivo `coverage.py `con un threadshold de 90%, con el fin de garantizar que el código desarrollado siempre cuente con un alto nivel de cobertura en pruebas unitarias. <br><br>
+
+
+- - [merge_on_main_after_approved_pr](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/merge_on_main_after_approved_pr.yml)
+
+1. El workflow configurado dentro de este archivo es disparado cuando un pull request es creado o editado. Asegurando que sea ejecutada la ejecución de integración continua a partir de la validación de pruebas unitarias y cobertura de código. 
+
+2. Dentro del flujo de trabajo, hay un paso de validación que verifica si el pull request ha sido aprobado. Esta validación activa la ejecución de pruebas unitarias y la evaluación de la cobertura de código. Si ambas pruebas son exitosas, el código se fusiona con la rama main. De este modo, garantizamos que todo el código incorporado a main sea compatible con el existente, asegurando la calidad en términos de pruebas unitarias y cobertura.<br><br>
+
+- - [deployment_to_production](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/blob/main/.github/workflows/deployment_to_production.yml)
+
+1. El workflow configurado dentro de este archivo es disparado manualmente desde la interfaz de Github Actions. Para ello se esta requiriendo 2 entradas del usuario: **reason** y **tag**. El primero para dar visibilidad del motivo del despliegue y el segundo servirá como tag del despliegue
+
+2. El siguiente paso es darle accesos de escritura y realizar cambios en pull request al action de Github. 
+
+3. Después, dentro del workflow se realiza la clonación del repositorio, hacer la configuración del git, crear y configurar archivos de credenciales se realiza la configuración de imagenes Docker ejecutando el script  **build-images.sh** pasando como atributo la etiqueta ingresada<br><b>
+
+<img width="942" alt="image" src="https://github.com/user-attachments/assets/cc61e1ff-7ed4-469f-a06d-d49091e35f1d" />
+
+## **Sprint Backlog y asignación por integrante**
+
+**Tablero**: [Enlace](https://github.com/users/cczapatat/projects/3/views/13)<br><br>
+
+## **Commits / pullrequest**
+
+- - [Commits](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/commits/main/) sobre Main; Estos son mediante Pull Request o son commits asociados a la configuración de los workflows de Github Actions, de igual forma se pueden explorar los commits de otras ramas.
+- - [Pull Requests](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/pulls?q=)<br><br>
+
+## **Flujo de trabajo y estrategia de versionamiento**
+
+Nuestro **flujo de trabajo** consiste en ramas feature/** y fix/** según las HU, no hay commits directos sobre la rama main a menos que sean para configuración de ambientes como los workflows actions, posterior a la finalización del desarrollo se genera un pull request desde la rama feature|fix/** a main el cual es revisado y aprobado mínimo por otro miembro del equipo.
+
+### Ramas creadas durante el sprint
+<img width="1156" alt="image" src="https://github.com/user-attachments/assets/07766881-6caf-4c0c-abc9-3040cb4b998e" />
+<img width="1152" alt="image" src="https://github.com/user-attachments/assets/564246b3-1c21-4061-8c24-b666c9cff879" />
+
+Para la **estrategia de versionamiento** decidimos usar Trunk Base (mayor información [enlace](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development)), dado que nos ayuda a agilizar y promover la entrega continua, manteniendo código limpio y disponible para ser desplegado en todo momento.<br><br>
+
+### Historial gráfico sobre Main
+<img width="1485" alt="image" src="https://github.com/user-attachments/assets/60405f6f-dc4a-4c2b-8f3b-63711c57718a" />
+<img width="1484" alt="image" src="https://github.com/user-attachments/assets/a3d3d3f1-bd63-4e57-9975-4c884443a942" />
+<img width="1487" alt="image" src="https://github.com/user-attachments/assets/a334b583-644d-4b2d-9d1c-70a1196eb5a6" />
+
+
+## **Ejecución de pruebas**
+Para esta última semana del Sprint 3 de ejecución se garantizan pruebas unitarias sobre los componente trabajados en el Sprint usando Github Actions.<br>
+En el siguiente enlace se pueden detallar ejecuciones a lo largo de la semana. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/actions/workflows/push_feature_fix_branch.yml)<br><br>
+Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias exitosas de los diferentes componentes involucrados en las HU para el Sprint 3:
+
+### Flujo General
+!<img width="719" alt="image" src="https://github.com/user-attachments/assets/b4993608-c710-49a1-ba57-55d79c316d8d" />
+
+### Componente de Document Manager
+<img width="951" alt="image" src="https://github.com/user-attachments/assets/c0603a8d-b48f-4f56-92fc-bf9e7839ef77" />
+
+### Componente de Stores
+<img width="925" alt="image" src="https://github.com/user-attachments/assets/2460603d-b17b-49c8-9bb9-987cb18d5ebf" />
+
+### Componente de Products
+<img width="1015" alt="image" src="https://github.com/user-attachments/assets/8f0f3624-1095-4d16-b69d-dd7ca31ec9f1" />
+
+### Componente de Product Worker
+<img width="992" alt="image" src="https://github.com/user-attachments/assets/aca4537f-b0dd-476f-9032-6c245f6c2d04" />
+
+### Componente de Massive
+<img width="992" alt="image" src="https://github.com/user-attachments/assets/fb1b0a96-d7d0-4d7e-bc41-c209a41ef224" />
+
+### Componente de Seller
+<img width="1016" alt="image" src="https://github.com/user-attachments/assets/598d328a-9d84-459a-b782-186a29f51bec" />
+
+### Componente de Client
+<img width="969" alt="image" src="https://github.com/user-attachments/assets/184bc953-8e2b-4a91-854f-79bd37e9404d" />
+
+### Componente de User Session Manager
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/f3ecabed-136d-4f28-ae71-2e94274190d2" />
+
+### Componente de Stocks Api
+<img width="996" alt="image" src="https://github.com/user-attachments/assets/b53d6fd8-9a25-4daf-a060-f6621ceea458" />
+
+### Componente de Order
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/6f4fcf1b-2861-4edf-a69c-8d68acb89578" />
+
+### Componente de Route
+<img width="837" alt="image" src="https://github.com/user-attachments/assets/63985444-b89f-4a73-8755-238c83bf474e" />
+
+### Componente de Video Api
+<img width="968" alt="image" src="https://github.com/user-attachments/assets/c1aa546b-7833-4f45-aa34-be218b5e7d70" />
+
+### Componente de Video Recommendation
+<img width="1020" alt="image" src="https://github.com/user-attachments/assets/8f1422bd-79fe-4c46-8889-eaa40b306b99" />
+
+### Componente de Visit
+<img width="982" alt="image" src="https://github.com/user-attachments/assets/aa38c654-0fde-48aa-819f-2f997a729b2d" />
+
+### Componente WEB
+<img width="817" alt="image" src="https://github.com/user-attachments/assets/f9b02f7f-2275-423a-9998-db29d063cc8a" />
+
+### Componente de Manufacture Api
+<img width="1113" alt="image" src="https://github.com/user-attachments/assets/ff6d443f-1858-45d4-aca7-47c59fa8e96c" />
+
+### Componente de Manufacture Worker
+<img width="993" alt="image" src="https://github.com/user-attachments/assets/84663992-fe84-4c02-be66-f39f7d705bed" />
+
+### Componente de Monitor
+<img width="902" alt="image" src="https://github.com/user-attachments/assets/e02cd68c-a65f-4a53-9935-6dd581618c73" />
+
+<br><br>
+
+### **Aprobación de Pull Request**
+<img width="842" alt="image" src="https://github.com/user-attachments/assets/34f26a68-f01c-47ed-8bae-4636720c3385" />
+
+### **Deploy a Producción**
+<img width="857" alt="image" src="https://github.com/user-attachments/assets/557fb070-0a2f-4abf-9123-bc920adb81f7" />
+
+### Cypress:
+También se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
+
+#### Crear Alarma
+// TODO
+
+### Espresso:
+También se garantiza la ejecución de pruebas E2E con Expresso.
+
+#### Consulta de disponibilidad de producto
+![SearchProductStock](https://github.com/user-attachments/assets/73b8ca56-9f43-4a14-8f1d-c5b57067597d)
+
+#### Notificación y Alertas por Stock
+// TODO
+
+## **Peer review**
+
+Tal como se mencionó en la semana anterior toda funcionalidad antes de ser integrada a la rama principal cuenta con un pull request, una revisión y aprobación por mínimo uno de los miembros del equipo, además la aprobación es necesaria para la ejecución de uno de los Github Actions.<br><br>
+
+<img width="1181" alt="image" src="https://github.com/user-attachments/assets/b71c947b-c767-4bff-abe6-991e58e37d7b" />
+
+## Evidencias de Avance Semanal - [Link](//TODO <br>
+
+- **Burndown Chart**
+Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los segundos **11 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
+
+![image](https://github.com/user-attachments/assets/1f8884b7-27ae-436b-85e7-709594b5b390)
+
+<br><br>
+
+- **Velocity Time Chart**
+Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar **11 story points** lo cual se llevo con éxito. Esto se puede observar en la siguiente imagen:<br><br>
+
+![image](https://github.com/user-attachments/assets/328dea58-a2ea-4d3c-837c-ba811bacd5b8)
+
+- **Business Value Chart**<br><br>
+En esta semana 2 del Sprint 3, el valor de negocio estimado a entregar era aproximadamente de **11,23** para lograr un total acumulado **85,71**. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar esta semana: <br><br>
+
+![image](https://github.com/user-attachments/assets/c690b3b4-1d54-4107-a6fc-01bd9364a07c)
+
+---
+
+## Tablero del Proyecto
+
+* [Tablero Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
+* [Plan de Trabajo](https://github.com/users/cczapatat/projects/3/views/7)
+
+
+---
+
+## Accesibilidad
+
+* Se utiliza la prueba de accesibilidad de Android y se realizan las siguientes mejoras para el aplicativo mobile:
+![image](https://github.com/user-attachments/assets/67cfb245-f1a3-4fef-8d07-06e3a1f3bcaa)
+![image](https://github.com/user-attachments/assets/60bbe5bb-b096-4f78-80df-4ff23385464d)
+![image](https://github.com/user-attachments/assets/6aca3711-bcb5-4fc7-b4b7-3534b59e221c)
