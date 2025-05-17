@@ -151,24 +151,43 @@ Tal como se mencionó en la semana anterior toda funcionalidad antes de ser inte
 
 <img width="1181" alt="image" src="https://github.com/user-attachments/assets/b71c947b-c767-4bff-abe6-991e58e37d7b" />
 
-## Evidencias de Avance Semanal - [Link](//TODO <br>
+## Evidencias de Avance Semanal - [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_paradac_uniandes_edu_co/EcUBTbSwiIREo1XZbShECbUBZbyfU-LUq3xiCdE26A5ZsA?e=lWZS96) <br>
 
 - **Burndown Chart**
-Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los segundos **11 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
+Para el Sprint 3, estimamos ejecutar en total **41 story points**. Finalizando esta semana logramos ejecutar los últimos **14 story points**. Tal objetivo fue desarrollado a cabalidad tal y como se observa en la siguiente imagen:<br><br>
 
-![image](https://github.com/user-attachments/assets/1f8884b7-27ae-436b-85e7-709594b5b390)
+<img width="899" alt="image" src="https://github.com/user-attachments/assets/7385d874-11df-4961-8ffc-2a0acd062e2f" />
 
 <br><br>
 
 - **Velocity Time Chart**
-Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar **11 story points** lo cual se llevo con éxito. Esto se puede observar en la siguiente imagen:<br><br>
+Tal y como se mencionó previamente esta semana se tenia contemplado desarrollar **14 story points** lo cual se llevo con éxito. Esto se puede observar en la siguiente imagen:<br><br>
 
-![image](https://github.com/user-attachments/assets/328dea58-a2ea-4d3c-837c-ba811bacd5b8)
+<img width="940" alt="image" src="https://github.com/user-attachments/assets/87e48d6f-792c-4117-adfa-e18e2a83cb5c" />
 
 - **Business Value Chart**<br><br>
-En esta semana 2 del Sprint 3, el valor de negocio estimado a entregar era aproximadamente de **11,23** para lograr un total acumulado **85,71**. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar esta semana: <br><br>
+En esta semana 3 del Sprint 3, el valor de negocio estimado a entregar era aproximadamente de **14,29** para lograr un total acumulado **100**. Como se ha mencionado anteriormente, al lograr la ejecución de los puntos de historia estimados, dicho valor de negocio entregado se logró al finalizar esta semana: <br><br>
 
-![image](https://github.com/user-attachments/assets/c690b3b4-1d54-4107-a6fc-01bd9364a07c)
+<img width="985" alt="image" src="https://github.com/user-attachments/assets/26d994e9-a9a9-4b7c-9efa-2c4544bfee4b" />
+
+- **Release Burndown Chart**<br>
+El sprint 3 comenzó con 41 puntos de historia faltantes. Al ejecutarse de manera exitosa cada una de las tareas, se cumple con el 100%:
+
+<img width="795" alt="image" src="https://github.com/user-attachments/assets/cba34cd3-a531-4e8d-866c-ef31526d6c30" />
+
+- **Code Coverage Chart** <br>
+
+Para cada unos de los componentes backend se está contemplando una cobertura en pruebas unitarias mayor al 90%. Las siguientes imagenes evidencian que el código desarrollado es cubierto cubriendo tal condición: [Enlace](https://uniandes-my.sharepoint.com/:x:/r/personal/c_paradac_uniandes_edu_co/Documents/Proyecto%20II/Semana7/[Entregables-Semana7.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/c_paradac_uniandes_edu_co/Documents/Proyecto%20II/Semana7/Entregables-Semana7.xlsx?d=wb44d01c588b04484a355d96d284409b5&csf=1&web=1&e=yOkQDJ&nav=MTVfezM0RDkzOTg1LUUwMEItNEU4OC1CMTZFLTUxREExQTQwRUNDQ30)?d=wb44d01c588b04484a355d96d284409b5&csf=1&web=1&e=yOkQDJ&nav=MTVfezM0RDkzOTg1LUUwMEItNEU4OC1CMTZFLTUxREExQTQwRUNDQ30)
+
+<img width="1502" alt="image" src="https://github.com/user-attachments/assets/2718a42a-cea6-4303-a494-219a1583e3a1" />
+<img width="1504" alt="image" src="https://github.com/user-attachments/assets/18608397-cf51-4188-a963-a1679860e609" />
+<img width="1461" alt="image" src="https://github.com/user-attachments/assets/ce8490b5-0029-4c7c-a3fa-79e48c00837f" />
+
+
+- **Retrospectiva** <br>
+Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del Sprint en donde salieron varios acuerdos y oportunidades de mejora a ser tenidas en cuenta para mejorar el flujo de trabajo y colaboración:
+
+// TODO
 
 ---
 
@@ -176,7 +195,6 @@ En esta semana 2 del Sprint 3, el valor de negocio estimado a entregar era aprox
 
 * [Tablero Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
 * [Plan de Trabajo](https://github.com/users/cczapatat/projects/3/views/7)
-
 
 ---
 
