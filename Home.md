@@ -23,9 +23,9 @@
 
 ## Documentación del producto final.
 
-* **[Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Documentaci%C3%B3n-T%C3%A9cnica-SmartStock)**
-
 ### Documentación técnica del producto.
+
+* **[Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Documentaci%C3%B3n-T%C3%A9cnica-SmartStock)**
 
 ### Instructivo de usuario para el uso del producto
 
