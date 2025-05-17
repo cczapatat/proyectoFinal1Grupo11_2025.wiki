@@ -348,7 +348,7 @@ activas en sistema siga las siguientes pasos:
 
 1. Seleccionar en el menú de navegación la opción Notificaciones
 
-![image](https://github.com/user-attachments/assets/62f7c381-46c0-4ba9-90c2-2e8f6f287ecb)
+<img width="418" alt="Screenshot 2025-05-16 at 8 57 09 PM" src="https://github.com/user-attachments/assets/62f7c381-46c0-4ba9-90c2-2e8f6f287ecb" />
 
 2. El pantalla se mostraran las notificaciones disponibles 
 
