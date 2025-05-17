@@ -23,6 +23,13 @@
 
 ### Proyecto Integrador 2
 ---
+# [Sprint 3 - Cierre](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre)
+- [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre#configuraci%C3%B3n-del-ambiente-de-devops)
+- [Evidencias de cierre sprint](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre#evidencias-de-avance-semanal---link-)
+- [Documentación del producto final](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre#documentaci%C3%B3n-del-producto-final)
+- [Tablero del Proyecto](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre#tablero-del-proyecto)
+- [Accesibilidad Mejoras Móvil](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Cierre#accesibilidad)
+
 # [Sprint 3 - Avance Intermedio](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio)
 - [Configuración del ambiente de trabajo DevOps](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio#configuraci%C3%B3n-del-ambiente-de-devops)
 - [Evidencias de avance semanal](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Sprint-3-%E2%80%90-Avance-Intermedio#evidencias-de-avance-semanal---link-)
