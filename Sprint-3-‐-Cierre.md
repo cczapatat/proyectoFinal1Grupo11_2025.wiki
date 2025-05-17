@@ -134,7 +134,8 @@ Y en la siguiente imagen se pueden observar la ejecución de pruebas unitarias e
 También se garantiza la ejecución de pruebas E2E con Cypress para el componente Web:
 
 #### Crear Alarma
-// TODO
+<img width="1449" alt="Captura de pantalla 2025-05-16 a la(s) 9 16 55 p  m" src="https://github.com/user-attachments/assets/8afc7c39-6ac1-4175-8fbb-f9f1dc5145a7" />
+
 
 ### Espresso:
 También se garantiza la ejecución de pruebas E2E con Expresso.
