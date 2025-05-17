@@ -191,6 +191,17 @@ Finalizando Sprint hemos realizado al interior del equipo la retrospectiva del S
 
 ---
 
+## Documentación del producto final.
+
+### Documentación técnica del producto.
+
+### Instructivo de usuario para el uso del producto
+
+* Aplicación Móvil. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Manual-de-Operaci%C3%B3n-%E2%80%90-Aplicativo-M%C3%B3vil-SmartStock)
+* Aplicación Web. [Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Manual-de-Operaci%C3%B3n-%E2%80%90-Aplicativo-Web-SmartStock)
+
+---
+
 ## Tablero del Proyecto
 
 * [Tablero Sprint 3](https://github.com/users/cczapatat/projects/3/views/13)
