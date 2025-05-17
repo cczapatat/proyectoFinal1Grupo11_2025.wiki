@@ -27,9 +27,11 @@
 **Audiencia**: Vendedores, Compradores, supervisores y personal autorizado.
 
 
+
+
+## 2. Vision de arquitectura
 [Objetivos y restricciones](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Objetivos-y-restricciones)
 
-## Vision de arquitectura
 ### Modelo de contexto
 ![DiagramaContextoEntrega2](https://github.com/user-attachments/assets/7b5fd147-6f25-4e7a-9678-a105a6fa9689)
 ### Modelo de dominio
@@ -40,7 +42,7 @@
 ![DespliegueSmartStock](https://github.com/user-attachments/assets/fbd1a2ed-928d-443b-a4d5-0c6bfaa11d0e)
 
 
-## Modelos de arquitectura, Patrones Detallados
+## 3. Modelos de arquitectura, Patrones Detallados
 
 ### [Diseño detallado de Arquitectura - PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EeEKO3ndzuVOjT7yJAsM9wIBXkUN0B87Q1wZfQ4GpvDG3Q?e=ouR94R)
 
@@ -61,23 +63,23 @@
 [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/c_zapatat_uniandes_edu_co/EaoJ_8ifM9hHmugXKWpEOkgBecEF4kA-w_qTH7l03IhRHA?e=3kWAvE)
 
 
-## Actualización del documento de arquitectura
+## 4. Documento de arquitectura
 
 Respecto al documento de arquitectura, este contiene información sobre las principales decisiones de diseño de arquitectura.  [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EeEKO3ndzuVOjT7yJAsM9wIBXkUN0B87Q1wZfQ4GpvDG3Q?e=ouR94R)
 
-## Estrategia de Pruebas
+## 5. Estrategia de Pruebas
 
 Respecto a la estrategia de pruebas que se utilizo durante la ejecución de todo el proyecto, se adjunta el siguiente documento que presenta a detalla las principales tareas y estrategias usadas.
 [Documento](https://uniandes-my.sharepoint.com/:b:/g/personal/c_zapatat_uniandes_edu_co/EVfmxt5MRvpChru4XCtU1TIBCGAO7fwB3A_KKf1WGz_zDA?e=qdXTuy)
 
 
-## Despliegue en Kubernetes
+## 6. Despliegue en Kubernetes
 
 Como proceso de despliegue en Kubernes generamos una nueva carpeta de deployment el cual contiene los archivos guías para el correcto despliegue.<br>
 
 - [deployment](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/tree/main/deployment)<br>
 
-## Frameworks y Ambientes
+## 7. Frameworks y Ambientes
 
 ### Framework para pruebas
 
