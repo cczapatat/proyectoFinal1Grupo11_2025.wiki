@@ -337,6 +337,19 @@ Para configurar el lector de pantalla en Android, puedes seguir estos pasos:
 2. Descarga la aplicación gratuita modo lectura desde Google Play Store. Accede a Ajustes > Accesibilidad. Busca y selecciona "Modo lectura". Activa el acceso directo. En la ventana emergente, permite que el servicio tenga control completo de tu dispositivo.
 3. Con Reading mode, puedes personalizar tu experiencia de lectura de pantallas en Android. Cambia el contraste, el color y el tamaño de la fuente del texto sin modificar el contenido. También puedes usar la función de lectura en voz alta para escuchar el contenido.
 
+## 12. Notificaciones:
+
+El usuario recibirá notificaciones en tiempo real cuando el sistema de monitoreo de stock active una alarma. 
+
+Para ver las notificaciones 
+activas en sistema siga las siguientes pasos:
+
+![](https://files.slack.com/files-pri/T016SMWPSQ5-F08S75JJEKZ/image.png)
+
+1. Seleccionar en el menú de navegación la opción Notificaciones
+<img width="418" alt="Screenshot 2025-05-16 at 8 57 09 PM" src="https://github.com/user-attachments/assets/55353f39-6184-45b5-98fe-ba3d045bcab7" />
+
+
 ## 12. Solución de Problemas
 **Problemas comunes**:
 - "Error de conexión": Verificar red móvil/WiFi
