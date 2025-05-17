@@ -221,3 +221,10 @@ Algunas Caracteristicas:
 * Instaladores multiplataforma o ejecutarse en Cloud Shell basado en la Web
 * Implementa aplicaciones en App Engine o Cloud Functions
 * Texto de ayuda incorporado y documentación web integral
+
+#### Firebase
+
+Sobre Firebase implementamos Firebase Realtime Database con el objetivo de publicar alarmas en tiempo real, donde el backend publica un nuevo evento y el dispositivo lo captura y lo evidencia.
+
+<img width="473" alt="image" src="https://github.com/user-attachments/assets/c50da802-a58f-4f8a-a3bb-70fbb0fadaa7" />
+
