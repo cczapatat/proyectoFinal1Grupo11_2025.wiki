@@ -1,3 +1,50 @@
+## 0. Instalación
+
+### Recursos necesarios
+* **Cuenta de GCP**
+* * Cluster de Kubernetes -> Para despliegue de componentes.
+* * Maquina de EC2 -> Para desplegar Redis
+* * Una instancia de Cloud SQL con Postgres 14. -> Desplegar la BD Postgres 14.
+* * Pub/Sub -> Desplegar Tópicos para comandos y eventos.
+* * Artifact Registry -> Para desplegar las diferentes versiones de los componentes contenerizados.
+* * Cloud Storage -> Para Almacenar Archivos de masivos, Subir videos.
+* * Redes/VPN
+
+* **Cuenta de Firebase**
+* * Realtime Database -> Para publicar alertas.
+
+### Instalación.
+
+#### Componentes backends
+
+`pip install --upgrade --no-cache-dir pip==23.2.1`<br>
+`pip install --no-cache-dir -r requirements.txt`<br>
+`flask --app . run --host=0.0.0.0 --port={PORT}`<br>
+
+#### Componente Web
+
+##### Producción
+
+`npm ci --quiet --no-optional --no-fund --no-audit --unsafe-perm=true --max-old-space-size=2048`<br>
+`npx --max-old-space-size=2048 --max-workers=2 ng build --configuration production --no-progress --verbose --build-optimizer=false`<br>
+`node server.js`
+
+#### Local
+
+`npm install`<br>
+`ng serve --configuration development`
+
+### Generación de Imagenes Docker.
+
+`sh build-images.sh`
+
+### Deploy en Kubernetes
+
+`cd deployment`<br>
+`sh run_k8s.sh`<br>
+
+---
+
 ## 1. Introducción
 **SmartStock** es una solución móvil integral diseñada para potenciar la gestión comercial de equipos de ventas en terreno y permite a los clientes gestionar sus pedidos y consultar productos. La aplicación centraliza las siguientes operaciones clave:  
 
