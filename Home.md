@@ -23,6 +23,9 @@
 
 ## Documentación del producto final.
 
+### APK de aplicación movil.
+* **[Enlace] (https://uniandes-my.sharepoint.com/:u:/g/personal/je_munozr1_uniandes_edu_co/ERXonBYjp91DivLQ4pLPwuIBVn7q_7d2G1inQKglXVwMKQ?e=bI1pZm)
+
 ### Documentación técnica del producto.
 
 * **[Enlace](https://github.com/cczapatat/proyectoFinal1Grupo11_2025/wiki/Documentaci%C3%B3n-T%C3%A9cnica-SmartStock)**
