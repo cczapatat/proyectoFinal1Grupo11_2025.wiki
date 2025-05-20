@@ -24,7 +24,7 @@
 ## Documentación del producto final.
 
 ### APK de aplicación movil.
-* **[Enlace] (https://uniandes-my.sharepoint.com/:u:/g/personal/je_munozr1_uniandes_edu_co/ERXonBYjp91DivLQ4pLPwuIBVn7q_7d2G1inQKglXVwMKQ?e=bI1pZm)
+* [Enlace] (https://uniandes-my.sharepoint.com/:u:/g/personal/je_munozr1_uniandes_edu_co/ERXonBYjp91DivLQ4pLPwuIBVn7q_7d2G1inQKglXVwMKQ?e=bI1pZm)
 
 ### Documentación técnica del producto.
 
